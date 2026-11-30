@@ -1,5 +1,53 @@
 [
   {
+    "id": "txdps-2006",
+    "title": "Lucas Michael King",
+    "agency": "Texas Department of Public Safety",
+    "country": "US",
+    "regions": [
+      "Texas"
+    ],
+    "caseType": "Wanted Sex Offender",
+    "description": "Failure to Comply with Sex Offender Registration Requirements, Evading Arrest/Detention, Theft of Property",
+    "reward": 5000,
+    "rewardText": "Up To $5,000 Reward",
+    "status": "Open",
+    "summary": "Lucas Michael KING is a convicted sex offender required to register annually. He has ties to Bell County, including the city of Killeen, Texas. He also has ties to the states of Michigan and Ohio. In February 2026, KING was convicted of Indecency with a Child Sexual Contact following an incident with a 12-year-old girl. Subsequently, he received 10 years' probation. On September 30, 2026, a warrant was issued out of Bell County for his arrest for Failure to Comply with Sex Offender Registration Requirements. Additionally, KING has two separate warrants, issued out of Williamson County, for Felony Evading Arrest/Detention and Theft of Property. He also has two warrants, out of Ohio, for Larceny - Credit Card Theft and Crimes Against Person - Aggravated Menacing.",
+    "warningMessage": "Do not approach or attempt to apprehend any individual. Submit information directly to the Texas Department of Public Safety.",
+    "aliases": [
+      "Lucus Michael King",
+      "Luke King",
+      "Harry King"
+    ],
+    "age": null,
+    "dateOfBirth": "5/21/2000",
+    "placeOfBirth": null,
+    "sex": "Male",
+    "race": "White",
+    "nationality": null,
+    "hair": null,
+    "eyes": null,
+    "height": "5'10\"",
+    "weight": "160",
+    "locations": "Killeen, Texas",
+    "distinguishingFeatures": "Tattoos on Chest, Left Arm, Right Arm",
+    "fieldOffice": "Texas",
+    "publishedDate": "2026-11-30",
+    "lastVerified": "2026-11-30",
+    "sourceUpdatedDate": null,
+    "sourceUrl": "https://www.dps.texas.gov/Texas10MostWanted/MostWanted/SexOffenderDetails?id=2006",
+    "sourceTitle": "Texas DPS Most Wanted: Lucas Michael King",
+    "sourceAuthor": "Texas Department of Public Safety",
+    "imageUrl": "/media/texas-dps/txdps-2006-1.jpg",
+    "imageUrls": [
+      "/media/texas-dps/txdps-2006-1.jpg",
+      "/media/texas-dps/txdps-2006-2.jpg",
+      "/media/texas-dps/txdps-2006-3.jpg",
+      "/media/texas-dps/txdps-2006-4.jpg"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
     "id": "txdps-2007",
     "title": "Lavelton Adolfo McNally",
     "agency": "Texas Department of Public Safety",
