@@ -1,19 +1,13 @@
 {
-  "updatedAt": "2026-12-01T09:32:59.907400+00:00",
+  "updatedAt": "2026-12-01T16:37:15.160967+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2264,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "opp",
-      "fq",
-      "cfseu-bc",
-      "rfj",
-      "usms",
-      "uspis",
-      "txdps"
+      "rfj"
     ],
     "updatedToday": 11,
     "totalSources": 14
@@ -27,10 +21,10 @@
       "usedStaleData": false,
       "count": 1243,
       "error": null,
-      "durationSeconds": 3.03,
+      "durationSeconds": 1.599,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
-      "lastSuccessAt": "2026-12-01T09:32:59.907400+00:00"
+      "lastAttemptAt": "2026-12-01T16:37:15.160967+00:00",
+      "lastSuccessAt": "2026-12-01T16:37:15.160967+00:00"
     },
     {
       "id": "opp",
@@ -40,8 +34,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 1.536,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
       "lastSuccessAt": "2026-12-01T09:32:59.907400+00:00"
     },
@@ -66,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.123,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -118,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.296,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
       "lastSuccessAt": null
     },
@@ -131,10 +125,10 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": 5.934,
+      "durationSeconds": 0.655,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
-      "lastSuccessAt": "2026-12-01T09:32:59.907400+00:00"
+      "lastAttemptAt": "2026-12-01T16:37:15.160967+00:00",
+      "lastSuccessAt": "2026-12-01T16:37:15.160967+00:00"
     },
     {
       "id": "usms",
@@ -144,8 +138,8 @@
       "usedStaleData": false,
       "count": 61,
       "error": null,
-      "durationSeconds": 11.985,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
       "lastSuccessAt": "2026-12-01T09:32:59.907400+00:00"
     },
@@ -170,8 +164,8 @@
       "usedStaleData": true,
       "count": 305,
       "error": "HTTPError: HTTP Error 504: Gateway Time-out",
-      "durationSeconds": 57.848,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
       "lastSuccessAt": "2026-11-06T12:01:46.401116+00:00"
     },
@@ -183,8 +177,8 @@
       "usedStaleData": false,
       "count": 69,
       "error": null,
-      "durationSeconds": 8.374,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-01T09:32:59.907400+00:00",
       "lastSuccessAt": "2026-12-01T09:32:59.907400+00:00"
     },
