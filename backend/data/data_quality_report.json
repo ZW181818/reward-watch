@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:01:53.891432+00:00",
+  "generatedAt": "2026-12-01T05:00:13.748415+00:00",
   "totalCases": 2264,
   "sourceRecords": 2303,
   "multiSourceCases": 38,
@@ -63,6 +63,7 @@
   "freshness": {
     "allSourcesFresh": false,
     "staleSources": [
+      "opp",
       "fq",
       "cfseu-bc",
       "uspis"

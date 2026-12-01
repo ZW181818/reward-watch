@@ -1,14 +1,17 @@
 {
-  "updatedAt": "2026-12-01T00:01:53.891432+00:00",
+  "updatedAt": "2026-12-01T05:00:13.748415+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2264,
   "batch": {
-    "name": "china",
+    "name": "canada-east",
     "requestedSources": [
-      "cn-police"
+      "opp",
+      "fq",
+      "eps",
+      "ns-reward"
     ],
-    "updatedToday": 1,
+    "updatedToday": 3,
     "totalSources": 14
   },
   "sources": [
@@ -29,13 +32,13 @@
       "id": "opp",
       "name": "Ontario Provincial Police public investigations",
       "country": "Canada",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 96,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-11-30T02:11:30.830254+00:00",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "durationSeconds": 10.261,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-01T05:00:13.748415+00:00",
       "lastSuccessAt": "2026-11-30T02:11:30.830254+00:00"
     },
     {
@@ -59,9 +62,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-11-30T02:11:30.830254+00:00",
+      "durationSeconds": 0.091,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-01T05:00:13.748415+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -72,10 +75,10 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-11-30T02:11:30.830254+00:00",
-      "lastSuccessAt": "2026-11-30T02:11:30.830254+00:00"
+      "durationSeconds": 4.828,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-01T05:00:13.748415+00:00",
+      "lastSuccessAt": "2026-12-01T05:00:13.748415+00:00"
     },
     {
       "id": "rcmp-bc",
@@ -150,10 +153,10 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-11-30T02:11:30.830254+00:00",
-      "lastSuccessAt": "2026-11-30T02:11:30.830254+00:00"
+      "durationSeconds": 4.028,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-01T05:00:13.748415+00:00",
+      "lastSuccessAt": "2026-12-01T05:00:13.748415+00:00"
     },
     {
       "id": "uspis",
@@ -189,8 +192,8 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": 112.28,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-01T00:01:53.891432+00:00",
       "lastSuccessAt": "2026-12-01T00:01:53.891432+00:00"
     }
