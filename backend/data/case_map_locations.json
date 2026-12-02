@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T20:29:02.673209+00:00",
-  "sourceFingerprint": "ea2e61b632d98518e92c319c3c2c5d7330c950feba450a19a1242be5193de03f",
+  "generatedAt": "2026-12-02T15:04:28.462493+00:00",
+  "sourceFingerprint": "a2e253bc16d42e1112992cf060dbbb0eecbf3b56633c8012fc132d184c2890c8",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 392,
+    "city": 390,
     "region": 177
   },
   "unresolved": [
@@ -98,16 +98,6 @@
         "label": "Spokane, Washington",
         "latitude": 47.65966,
         "longitude": -117.42908,
-        "precision": "city",
-        "locationType": "official_location",
-        "approximate": false
-      }
-    ],
-    "rcmp-bc-4358886-cassandra-monckton-milnes": [
-      {
-        "label": "Terrace, British Columbia",
-        "latitude": 54.51634,
-        "longitude": -128.60345,
         "precision": "city",
         "locationType": "official_location",
         "approximate": false
@@ -286,16 +276,6 @@
       }
     ],
     "rcmp-bc-4357805-craig-aaron-skin": [
-      {
-        "label": "Prince George, British Columbia",
-        "latitude": 53.9166,
-        "longitude": -122.75301,
-        "precision": "city",
-        "locationType": "official_location",
-        "approximate": false
-      }
-    ],
-    "rcmp-bc-4357608-johnny-james-timothy-boys": [
       {
         "label": "Prince George, British Columbia",
         "latitude": 53.9166,
