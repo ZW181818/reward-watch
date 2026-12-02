@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-02T15:04:25.578182+00:00",
+  "updatedAt": "2026-12-02T16:22:38.701371+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2262,
+  "totalCount": 2249,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
-      "rcmp-sk",
-      "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "fbi",
+      "fq",
+      "cfseu-bc",
+      "rfj",
+      "uspis"
     ],
-    "updatedToday": 9,
+    "updatedToday": 10,
     "totalSources": 14
   },
   "sources": [
@@ -21,12 +22,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 1243,
+      "count": 1244,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-01T16:37:15.160967+00:00",
-      "lastSuccessAt": "2026-12-01T16:37:15.160967+00:00"
+      "durationSeconds": 1.99,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-02T16:22:38.701371+00:00",
+      "lastSuccessAt": "2026-12-02T16:22:38.701371+00:00"
     },
     {
       "id": "opp",
@@ -49,8 +50,8 @@
       "usedStaleData": false,
       "count": 7,
       "error": null,
-      "durationSeconds": 6.216,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-02T15:04:25.578182+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -62,9 +63,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-02T12:38:09.015086+00:00",
+      "durationSeconds": 0.099,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-02T16:22:38.701371+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -88,8 +89,8 @@
       "usedStaleData": false,
       "count": 10,
       "error": null,
-      "durationSeconds": 15.937,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-02T15:04:25.578182+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -101,8 +102,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 3.254,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-02T15:04:25.578182+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -114,22 +115,22 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.406,
+      "durationSeconds": 0.133,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-02T15:04:25.578182+00:00",
+      "lastAttemptAt": "2026-12-02T16:22:38.701371+00:00",
       "lastSuccessAt": null
     },
     {
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 240,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-01T16:37:15.160967+00:00",
+      "error": "IncompleteRead: IncompleteRead(164276 bytes read)",
+      "durationSeconds": 4.917,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-02T16:22:38.701371+00:00",
       "lastSuccessAt": "2026-12-01T16:37:15.160967+00:00"
     },
     {
@@ -166,9 +167,9 @@
       "usedStaleData": true,
       "count": 305,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-01T22:31:17.833947+00:00",
+      "durationSeconds": 72.498,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-02T16:22:38.701371+00:00",
       "lastSuccessAt": "2026-11-06T12:01:46.401116+00:00"
     },
     {
