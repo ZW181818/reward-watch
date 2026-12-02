@@ -1,5 +1,45 @@
 [
   {
+    "id": "fbi-f105bf4be54a4e6f8f79628c50a76a52",
+    "title": "BANK ROBBERY - AMHERST, NEW HAMPSHIRE",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Massachusetts"
+    ],
+    "caseType": "Seeking Information",
+    "description": "November 19, 2026 Amherst, New Hampshire",
+    "reward": null,
+    "rewardText": null,
+    "status": "Information Requested",
+    "summary": "The Boston Division of the Federal Bureau of Investigation (FBI) and the Amherst Police Department in New Hampshire are seeking the public’s assistance in identifying the individual allegedly responsible for the robbery of the Bangor Savings Bank located at 69 NH Route 101A, in Amherst, New Hampshire, at approximately 11:00 a.m. on Thursday, November 19, 2026. The man entered the main entrance into Bangor Savings Bank and approached the teller counter. He indicated he had a firearm, passed a white plastic bag to the teller, and demanded money. He then obtained money from the teller and exited the rear of the building.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": "Male",
+    "race": null,
+    "nationality": null,
+    "hair": null,
+    "eyes": null,
+    "height": "5'10\"",
+    "weight": "200 pounds",
+    "fieldOffice": "Boston",
+    "publishedDate": "2026-11-30",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-12-02",
+    "sourceUrl": "https://www.fbi.gov/wanted/seeking-info/bank-robbery---amherst-new-hampshire",
+    "sourceTitle": "FBI Wanted: BANK ROBBERY - AMHERST, NEW HAMPSHIRE",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/seeking-info/bank-robbery---amherst-new-hampshire/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/seeking-info/bank-robbery---amherst-new-hampshire/@@images/image",
+      "https://www.fbi.gov/wanted/seeking-info/bank-robbery---amherst-new-hampshire/amherst2.jpg",
+      "https://www.fbi.gov/wanted/seeking-info/bank-robbery---amherst-new-hampshire/amherst3.jpg"
+    ],
+    "rewardCurrency": null
+  },
+  {
     "id": "txdps-2006",
     "title": "Lucas Michael King",
     "agency": "Texas Department of Public Safety",
@@ -1304,6 +1344,45 @@
     "imageUrl": "https://www.fbi.gov/wanted/seeking-info/mass-shooting-baltimore-maryland/@@images/image",
     "imageUrls": [
       "https://www.fbi.gov/wanted/seeking-info/mass-shooting-baltimore-maryland/@@images/image"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
+    "id": "fbi-c432f47aa13a48b4ad11bfd387ebc50a",
+    "title": "ROXANNE PALTAUF",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Texas"
+    ],
+    "caseType": "Missing Person / Kidnapping",
+    "description": "July 7, 2006 Austin, Texas",
+    "reward": 25000,
+    "rewardText": "The FBI is offering a reward of up to $25,000 for information leading to the location and positive identification of Roxanne Paltauf or her remains.",
+    "status": "Information Requested",
+    "summary": "The FBI's San Antonio Field Office and the Austin Police Department in Texas are seeking information from the public regarding the disappearance of Roxanne Paltauf. She was last seen at around 8:00 p.m. on July 7, 2006, while walking away from a motel located near I35 and Rundberg Lane in Austin, Texas. She left behind her clothing, purse, wallet, identification, and cell phone. Roxanne was wearing a gold necklace with a pendant of her name. She was 18 years old at the time, and has not been seen since.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": "January 3, 1988",
+    "placeOfBirth": null,
+    "sex": "Female",
+    "race": "White",
+    "nationality": null,
+    "hair": null,
+    "eyes": "Green",
+    "height": "5'4\"",
+    "weight": "125 pounds",
+    "fieldOffice": "San Antonio",
+    "publishedDate": "2026-10-21",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-10-22",
+    "sourceUrl": "https://www.fbi.gov/wanted/kidnap/roxanne-paltauf",
+    "sourceTitle": "FBI Wanted: ROXANNE PALTAUF",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/kidnap/roxanne-paltauf/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/kidnap/roxanne-paltauf/@@images/image",
+      "https://www.fbi.gov/wanted/kidnap/roxanne-paltauf/paltauf2.jpg"
     ],
     "rewardCurrency": "USD"
   },
@@ -22847,6 +22926,44 @@
     "rewardCurrency": "CAD"
   },
   {
+    "id": "fbi-ac9251d92f7d46c6aba522fe37557777",
+    "title": "DEFACEMENT OF FEDERAL BUILDING",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Illinois"
+    ],
+    "caseType": "Seeking Information",
+    "description": "Carbondale, Illinois June 10, 2025",
+    "reward": 1000,
+    "rewardText": "The FBI is offering a reward of up to $1,000 for information leading to the arrest and conviction of the unknown suspect.",
+    "status": "Information Requested",
+    "summary": "The Federal Bureau of Investigation's Springfield Field Office in Illinois is seeking the public's assistance in identifying the unknown suspect responsible for the defacement of the Senator Paul Simon Federal Building located at 250 West Cherry Street, Carbondale, Illinois, on the evening of June 10, 2025.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": null,
+    "race": null,
+    "nationality": null,
+    "hair": null,
+    "eyes": null,
+    "height": null,
+    "weight": null,
+    "fieldOffice": "Springfield",
+    "publishedDate": "2025-06-18",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/seeking-info/defacement-of-federal-building",
+    "sourceTitle": "FBI Wanted: DEFACEMENT OF FEDERAL BUILDING",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/seeking-info/defacement-of-federal-building/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/seeking-info/defacement-of-federal-building/@@images/image"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
     "id": "fbi-399fd16de1844f13956c61a540e4d9bb",
     "title": "GLENNA JANE WEST - ST. JOSEPH, MICHIGAN",
     "agency": "Federal Bureau of Investigation",
@@ -28849,6 +28966,49 @@
     "rewardCurrency": "USD"
   },
   {
+    "id": "fbi-8bec1ec02ad8491789a02bab3a7a47cc",
+    "title": "ABDUL SALAM MAHMOUD",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Illinois"
+    ],
+    "caseType": "Additional Violent Crimes",
+    "description": "Conspiracy to Commit War Crimes",
+    "reward": null,
+    "rewardText": null,
+    "status": "Open",
+    "summary": "Abdul Salam Mahmoud, a high-ranking Syrian government intelligence official, is wanted for his alleged involvement with engaging in a conspiracy to commit war crimes through the infliction of cruel and inhuman treatment of civilian detainees under his control, including United States citizens, during the course of the Syrian civil war. Mahmoud is charged with a conspiracy for the alleged crimes committed in detention facilities at the Mezzeh Military Airport (Mezzeh Prison), near Damascus, Syria. A federal arrest warrant was issued for Mahmoud in the United States District Court, Northern District of Illinois, Eastern Division, Chicago, Illinois, after he was charged with conspiracy to commit war crimes.",
+    "warningMessage": null,
+    "aliases": [
+      "Abd al-Salam Mahmoud",
+      "Abd al-Salam Mahmod",
+      "Abdel Salam Mahmoud",
+      "Abdel Salam Mahmud"
+    ],
+    "dateOfBirth": "1959",
+    "placeOfBirth": "Syria",
+    "sex": "Male",
+    "race": null,
+    "nationality": "Syrian",
+    "hair": null,
+    "eyes": null,
+    "height": null,
+    "weight": null,
+    "fieldOffice": "Chicago",
+    "publishedDate": "2024-12-08",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-12-02",
+    "sourceUrl": "https://www.fbi.gov/wanted/additional/abdul-salam-mahmoud",
+    "sourceTitle": "FBI Wanted: ABDUL SALAM MAHMOUD",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/additional/abdul-salam-mahmoud/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/additional/abdul-salam-mahmoud/@@images/image"
+    ],
+    "rewardCurrency": null
+  },
+  {
     "id": "fbi-0b99b1bfc66c4288950e5d3638d106d0",
     "title": "JAMIL HASSAN",
     "agency": "Federal Bureau of Investigation",
@@ -29580,6 +29740,86 @@
     "imageUrls": [
       "https://www.fbi.gov/wanted/cyber/ko-chung-sok/@@images/image",
       "https://www.fbi.gov/wanted/cyber/ko-chung-sok/ko-chung-sok2.jpg"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
+    "id": "fbi-31771041097c416f824bf0b7989c9acb",
+    "title": "RI KYONG SIK",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Missouri"
+    ],
+    "caseType": "Cyber's Most Wanted",
+    "description": "Conspiracy to Violate the International Emergency Economic Powers Act; Conspiracy to Commit Wire Fraud; Money Laundering Conspiracy; Conspiracy to Commit Identity Theft",
+    "reward": 5000000,
+    "rewardText": "The Rewards For Justice Program, United States Department of State, is offering a reward of up to $5 million for information that leads to the disruption of financial mechanisms of persons engaged in certain activities that support North Korea (Democratic People’s Republic of Korea, DPRK), including the exportation of workers from North Korea to generate revenue, money laundering, and specified cyber activity and actions that support North Korea’s weapons of mass destruction proliferation.",
+    "status": "Open",
+    "summary": "Ri Kyong Sik is wanted for his alleged involvement in a conspiracy to generate revenue and launder it for the North Korean regime from approximately April 2017 to approximately March 2023 in violation of United States and international sanctions. A federal arrest warrant was issued for Ri Kyong Sik in the United States District Court, Eastern District of Missouri, Eastern Division, St. Louis, Missouri, in December 2024.",
+    "warningMessage": null,
+    "aliases": [
+      "Li Gyong Sik"
+    ],
+    "dateOfBirth": "December 4, 1973",
+    "placeOfBirth": null,
+    "sex": "Male",
+    "race": "Asian",
+    "nationality": "North Korean",
+    "hair": "Black",
+    "eyes": "Brown",
+    "height": null,
+    "weight": null,
+    "fieldOffice": "St. Louis",
+    "publishedDate": "2024-11-12",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/cyber/ri-kyong-sik",
+    "sourceTitle": "FBI Wanted: RI KYONG SIK",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/cyber/ri-kyong-sik/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/cyber/ri-kyong-sik/@@images/image",
+      "https://www.fbi.gov/wanted/cyber/ri-kyong-sik/ri-kyong-sik2.png"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
+    "id": "fbi-32fbed0078724483adab6d1848b18284",
+    "title": "KIM MU RIM",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Missouri"
+    ],
+    "caseType": "Cyber's Most Wanted",
+    "description": "Conspiracy to Violate the International Emergency Economic Powers Act; Conspiracy to Commit Wire Fraud; Money Laundering Conspiracy; Conspiracy to Commit Identity Theft",
+    "reward": 5000000,
+    "rewardText": "The Rewards For Justice Program, United States Department of State, is offering a reward of up to $5 million for information that leads to the disruption of financial mechanisms of persons engaged in certain activities that support North Korea (Democratic People’s Republic of Korea, DPRK), including the exportation of workers from North Korea to generate revenue, money laundering, and specified cyber activity and actions that support North Korea’s weapons of mass destruction proliferation.",
+    "status": "Open",
+    "summary": "Kim Mu Rim is wanted for his alleged involvement in a conspiracy to generate revenue and launder it for the North Korean regime from approximately April 2017 to approximately March 2023 in violation of United States and international sanctions. A federal arrest warrant was issued for Kim Mu Rim in the United States District Court, Eastern District of Missouri, Eastern Division, St. Louis, Missouri, in December 2024.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": "June 28, 1987",
+    "placeOfBirth": null,
+    "sex": "Male",
+    "race": "Asian",
+    "nationality": "North Korean",
+    "hair": "Black",
+    "eyes": "Brown",
+    "height": null,
+    "weight": null,
+    "fieldOffice": "St. Louis",
+    "publishedDate": "2024-11-12",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/cyber/kim-mu-rim",
+    "sourceTitle": "FBI Wanted: KIM MU RIM",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/cyber/kim-mu-rim/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/cyber/kim-mu-rim/@@images/image",
+      "https://www.fbi.gov/wanted/cyber/kim-mu-rim/kim-mu-rim2.jpg"
     ],
     "rewardCurrency": "USD"
   },
@@ -33035,6 +33275,49 @@
     "rewardCurrency": "USD"
   },
   {
+    "id": "fbi-e32138709c8e409fbc7af6294ef771d0",
+    "title": "GRU 29155 CYBER ACTORS",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Maryland"
+    ],
+    "caseType": "Cyber's Most Wanted",
+    "description": "Conspiracy to Commit Computer Intrusion and Damage; Wire Fraud Conspiracy",
+    "reward": 10000000,
+    "rewardText": "The Rewards For Justice Program, United States Department of State, is offering a reward of up to $10 million for information leading to the location of these individuals.",
+    "status": "Open",
+    "summary": "Vladislav Yevgenyevich Borovkov , Denis Igorevich Denisenko , Yuriy Fedorovich Denisov , Dmitriy Yuryevich Goloshubov , Nikolay Aleksandrovich Korchagin , and Amin Timovich Stigal are wanted for their alleged involvement in criminal cyber activities between December of 2020 and August of 2024. The five Russian military intelligence officers and one civilian, Stigal, allegedly conspired on behalf of the Main Intelligence Directorate of the General Staff of the Russian Federation (GRU) Unit 29155, and allegedly targeted and compromised computer systems, including Ukrainian government systems associated to critical infrastructure, using “WhisperGate” malware. The men are also allegedly responsible for targeting and compromising critical infrastructure in dozens of Western allied countries. They are charged for their alleged roles in a computer hacking conspiracy intended to deploy destructive malware and take other disruptive actions, for the strategic benefit of Russia, through unauthorized access to victims’ computers. Federal arrest warrants were issued for each of the men in the United States District Court, District of Maryland, Baltimore, Maryland, on August 7, 2024, after they were charged with Conspiracy to Commit Computer Intrusion and Damage and Wire Fraud Conspiracy.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": null,
+    "race": null,
+    "nationality": null,
+    "hair": null,
+    "eyes": null,
+    "height": null,
+    "weight": null,
+    "fieldOffice": "Baltimore",
+    "publishedDate": "2024-08-08",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors",
+    "sourceTitle": "FBI Wanted: GRU 29155 CYBER ACTORS",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors/borovkov.jpg",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors/borovkov.jpg",
+      "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors/denisenko.jpg",
+      "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors/denisov1.jpg",
+      "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors/goloshubov.jpg",
+      "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors/korchagin.jpg",
+      "https://www.fbi.gov/wanted/cyber/gru-29155-cyber-actors/stigal.png"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
     "id": "uspis-17191",
     "title": "Kissimmee, FL: ARMED ROBBERY OF USPS LETTER CARRIER",
     "agency": "United States Postal Inspection Service",
@@ -33200,6 +33483,44 @@
       "https://www.uspis.gov/wp-content/uploads/2024/07/MIA-Div-Reward-USPS-Property-Robbery-BOLO.jpg"
     ],
     "rewardCurrency": "USD"
+  },
+  {
+    "id": "fbi-349cf0139bd44d47bc8b4a3707e9948d",
+    "title": "ROSALYN ANNE SAXSENMEIER - BEAR VALLEY, CALIFORNIA",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "California"
+    ],
+    "caseType": "ViCAP",
+    "description": "July 28, 2016 Bear Valley, California",
+    "reward": null,
+    "rewardText": null,
+    "status": "Information Requested",
+    "summary": "On July 28, 2016, Rosalyn Saxsenmeier went for a short walk at the Silver Valley Campground on the east end of Lake Alpine in Bear Valley, California. She has never been seen again. Saxsenmeier was last seen wearing a yellow or blue short-sleeved shirt, blue shorts, canvas tennis shoes, and wire rimmed reading glasses. She may have been wearing the following pieces of jewelry: A custom necklace with a blue/green opal stone on a very thin gold chain A silver, round pendant (a rocking horse with cut-outs on all four sides of the rocking horse) on a silver chain Watch (basic watch; not digital) Gold wedding band",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": "Female",
+    "race": "White",
+    "nationality": null,
+    "hair": "Brown",
+    "eyes": "Brown",
+    "height": "5'0\" to 5'1\"",
+    "weight": "125 to 130 pounds",
+    "fieldOffice": null,
+    "publishedDate": "2024-07-29",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/rosalyn-anne-saxsenmeier---bear-valley-california",
+    "sourceTitle": "FBI Wanted: ROSALYN ANNE SAXSENMEIER - BEAR VALLEY, CALIFORNIA",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/rosalyn-anne-saxsenmeier---bear-valley-california/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/vicap/missing-persons/rosalyn-anne-saxsenmeier---bear-valley-california/@@images/image"
+    ],
+    "rewardCurrency": null
   },
   {
     "id": "rfj-186909",
@@ -39982,45 +40303,6 @@
       "https://www.uspis.gov/wp-content/uploads/2023/11/LA-DIV-REWARD_POSTER_Dodge-Challenger.jpg"
     ],
     "rewardCurrency": "USD"
-  },
-  {
-    "id": "fbi-b35c37604bd14323b3feb0da928d3eb3",
-    "title": "MINDY CLEVIDENCE - HIGHLAND PARK, MICHIGAN",
-    "agency": "Federal Bureau of Investigation",
-    "country": "US",
-    "regions": [
-      "Michigan"
-    ],
-    "caseType": "ViCAP",
-    "description": "Highland Park, Michigan May 20, 1996",
-    "reward": null,
-    "rewardText": null,
-    "status": "Information Requested",
-    "summary": "Police are seeking information regarding the homicide of Mindy Clevidence. She was found shot in an alleyway in Highland Park, Michigan, on May 20, 1996. Clevidence was from Loudonville, Ohio, and was housed in a youth home located in Ohio shortly before her disappearance. It is believed that she left the youth home to meet up with friends in Detroit, Michigan. The victim was found with a white shirt with a yellow and black print smiley face, white skirt, white socks with low cut black and white gym shoes. A “Teddy Bear” watch with a leather band was found on her left arm. Initially, Clevidence was listed as Unidentified Remains until 2023, when she was identified through Forensic Genetic Genealogy. Investigators are asking anyone with information regarding this case to please come forward.",
-    "warningMessage": null,
-    "aliases": [],
-    "dateOfBirth": null,
-    "placeOfBirth": null,
-    "sex": "Female",
-    "race": "White",
-    "nationality": null,
-    "hair": "Brown",
-    "eyes": "Brown",
-    "height": null,
-    "weight": null,
-    "fieldOffice": null,
-    "publishedDate": "2023-11-20",
-    "lastVerified": "2026-12-02",
-    "sourceUpdatedDate": "2026-03-15",
-    "sourceUrl": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan",
-    "sourceTitle": "FBI Wanted: MINDY CLEVIDENCE - HIGHLAND PARK, MICHIGAN",
-    "sourceAuthor": "Federal Bureau of Investigation",
-    "imageUrl": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/@@images/image",
-    "imageUrls": [
-      "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/@@images/image",
-      "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/clevidence_watch.jpg"
-    ],
-    "rewardCurrency": null
   },
   {
     "id": "fbi-1b4045c775954ab0b294553bc4bebe3f",
@@ -62541,6 +62823,46 @@
     "rewardCurrency": "USD"
   },
   {
+    "id": "fbi-641ac2b3505c4525ab52381af7265eff",
+    "title": "LUIS DAVILA",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Arkansas"
+    ],
+    "caseType": "Missing Person / Kidnapping",
+    "description": "Monterrey or Nuevo Laredo, Tamaulipas, Mexico March 29, 2021",
+    "reward": null,
+    "rewardText": null,
+    "status": "Information Requested",
+    "summary": "The FBI’s Little Rock Field Office is seeking information from the public about an Arkansas resident who went to Mexico to visit his girlfriend and has not been seen since March 29, 2021. Luis Davila (31 years old at the time of his disappearance), is from Bentonville, Arkansas, and was in Mexico visiting his girlfriend near Monterrey. Luis was last seen near Monterrey, Mexico, on March 29, 2021, wearing a white shirt and jeans. He was driving a silver 2016 Nissan Maxima (Arkansas License Plate 936-VET). Although the whereabouts of Luis are unknown at this time, it is believed he may still be in Mexico, possibly near Nuevo Laredo, Tamaulipas. Luis may be the victim of a kidnapping.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": "Male",
+    "race": "Hispanic",
+    "nationality": "United States",
+    "hair": "Black",
+    "eyes": "Brown",
+    "height": "5'10\"",
+    "weight": "190 pounds",
+    "fieldOffice": "Little Rock",
+    "publishedDate": "2021-04-11",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/kidnap/luis-davila",
+    "sourceTitle": "FBI Wanted: LUIS DAVILA",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/kidnap/luis-davila/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/kidnap/luis-davila/@@images/image",
+      "https://www.fbi.gov/wanted/kidnap/luis-davila/thumbnail_luis-davila-2.jpg",
+      "https://www.fbi.gov/wanted/kidnap/luis-davila/thumbnail_luis-davila-3.jpg"
+    ],
+    "rewardCurrency": null
+  },
+  {
     "id": "uspis-10233",
     "title": "Las Vegas, NV: THEFT OF U.S. MAIL FROM A POSTAL VEHICLE",
     "agency": "United States Postal Inspection Service",
@@ -66702,6 +67024,45 @@
     "rewardCurrency": null
   },
   {
+    "id": "fbi-15529f5e35374063b38ba56984e73f77",
+    "title": "CHRISTOPHER W. BURNS",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Georgia"
+    ],
+    "caseType": "Most Wanted Fraudster",
+    "description": "Mail Fraud",
+    "reward": 150000,
+    "rewardText": "The FBI is offering a reward of up to $150,000 for information leading to the arrest and conviction of Christopher W. Burns.",
+    "status": "Open",
+    "summary": "Christopher W. Burns is wanted for his alleged involvement in a mail fraud scheme in Georgia. It is alleged that Burns defrauded dozens of victims of at least $10 million. As part of his scheme, Burns allegedly falsely told victims that he was investing their money in a “peer to peer” lending program in which loans were backed by collateral. In reality, the collateral promised by Burns either did not exist at all or was worth substantially less than Burns represented. He has not been seen since he left his home on September 24, 2020, one day before he was supposed to turn over documents related to his businesses to the Securities and Exchange Commission. A federal arrest warrant was issued for Burns on October 23, 2020, in the United States District Court, Northern District of Georgia, Atlanta, Georgia, after he was charged with mail fraud.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": "December 11, 1982",
+    "placeOfBirth": "Wayne, Pennsylvania",
+    "sex": "Male",
+    "race": "White",
+    "nationality": "American",
+    "hair": "Brown",
+    "eyes": "Brown",
+    "height": "6'2\"",
+    "weight": "240 pounds",
+    "fieldOffice": "Atlanta",
+    "publishedDate": "2020-12-09",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-06-02",
+    "sourceUrl": "https://www.fbi.gov/wanted/most-wanted-fraudsters/christopher-w-burns",
+    "sourceTitle": "FBI Wanted: CHRISTOPHER W. BURNS",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/most-wanted-fraudsters/christopher-w-burns/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/most-wanted-fraudsters/christopher-w-burns/@@images/image",
+      "https://www.fbi.gov/wanted/most-wanted-fraudsters/christopher-w-burns/burns2.jpg"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
     "id": "fbi-7b5d931ebb03419b8ddaa43a80de62a3",
     "title": "CHRISTOPHER W. BURNS",
     "agency": "Federal Bureau of Investigation",
@@ -70133,6 +70494,50 @@
       "https://www.fbi.gov/wanted/kidnap/vanessa-morales/moralesage.jpg"
     ],
     "rewardCurrency": null
+  },
+  {
+    "id": "fbi-a7fe130271704e1686f5c6e0a2441a36",
+    "title": "MAGGIE LONG",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Colorado"
+    ],
+    "caseType": "Seeking Information",
+    "description": "Homicide Victim Bailey, Colorado December 1, 2017",
+    "reward": 20000,
+    "rewardText": "The FBI is offering a reward of up to $20,000 for information leading to the arrest and conviction of the individuals responsible for the death of Maggie Long. Additional reward money may be available.",
+    "status": "Information Requested",
+    "summary": "On December 1, 2017, at approximately 7:00 pm, deputies with the Park County Sheriff's Office were dispatched to a house fire located at 3763 County Road 43 in Bailey, Colorado. It was reported in a 9-1-1 call that people were inside the residence causing damage. At least one male was on the property. After the fire was extinguished at the residence, Maggie Long's remains were discovered by fire rescue personnel. The El Paso County Coroner's Office later ruled her death a homicide. Long was 17 years old at the time of her death. Investigative efforts at the scene revealed a physical altercation took place between Long and her assailants before the fire started. The suspects stole a Beretta handgun, an AK-47-style rifle, 2,000 rounds of ammunition, a green safe, and jade figurines.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": null,
+    "race": null,
+    "nationality": null,
+    "hair": null,
+    "eyes": null,
+    "height": null,
+    "weight": null,
+    "fieldOffice": "Denver",
+    "publishedDate": "2019-11-22",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/seeking-info/maggie-long",
+    "sourceTitle": "FBI Wanted: MAGGIE LONG",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/seeking-info/maggie-long/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/seeking-info/maggie-long/@@images/image",
+      "https://www.fbi.gov/wanted/seeking-info/maggie-long/sketch-1-maggie-long.png",
+      "https://www.fbi.gov/wanted/seeking-info/maggie-long/sketch-2-maggie-long.png",
+      "https://www.fbi.gov/wanted/seeking-info/maggie-long/sketch-3-maggie-long.png",
+      "https://www.fbi.gov/wanted/seeking-info/maggie-long/maggie-long-pic-2.png",
+      "https://www.fbi.gov/wanted/seeking-info/maggie-long/maggie-long-pic-3.png",
+      "https://www.fbi.gov/wanted/seeking-info/maggie-long/maggie-long-pic-5.png"
+    ],
+    "rewardCurrency": "USD"
   },
   {
     "id": "fbi-a5c3e19fce0f41db994af0df6fac397c",
@@ -81347,6 +81752,46 @@
     "rewardCurrency": "USD"
   },
   {
+    "id": "fbi-a4380d3b-d780-4f0d-a611-057e2443ebef",
+    "title": "YEGIZAR KARAPETYAN",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "California"
+    ],
+    "caseType": "Violent Crime - Murders",
+    "description": "Unlawful Flight to Avoid Prosecution - Murder",
+    "reward": null,
+    "rewardText": null,
+    "status": "Open",
+    "summary": "Yegizar Karapetyan is wanted for his alleged involvement in the murder of a man on September 2, 2003, in Sacramento, California. Karapetyan, along with three accomplices, who have since been arrested, allegedly surrounded a man, pistol-whipped him, and stabbed him repeatedly with a large knife and Phillips head screwdriver. The victim died at the scene. A local arrest warrant was issued for Yegizar Karapetyan on September 5, 2003, by the Sacramento Superior and Municipal Court, District Court of California, County of Sacramento, California, after he was charged with murder. A federal arrest warrant was issued for Yegizar Karapetyan on September 30, 2003, by the United States District Court, Eastern District of California, Sacramento, California, after he was charged with unlawful flight to avoid prosecution.",
+    "warningMessage": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
+    "aliases": [
+      "Yeghiazar Gagiki Karapetyan"
+    ],
+    "dateOfBirth": "April 30, 1983",
+    "placeOfBirth": "Armenia",
+    "sex": "Male",
+    "race": "White",
+    "nationality": "Armenian",
+    "hair": "Brown",
+    "eyes": "Brown",
+    "height": "5'9\"",
+    "weight": "150 pounds",
+    "fieldOffice": "Sacramento",
+    "publishedDate": "2015-03-23",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/murders/yegizar-karapetyan",
+    "sourceTitle": "FBI Wanted: YEGIZAR KARAPETYAN",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/murders/yegizar-karapetyan/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/murders/yegizar-karapetyan/@@images/image"
+    ],
+    "rewardCurrency": null
+  },
+  {
     "id": "fbi-683e345f-ea25-4df0-ba7e-21a7b3b1e01f",
     "title": "GERARDO BELTRAN",
     "agency": "Federal Bureau of Investigation",
@@ -83059,45 +83504,6 @@
     "imageUrls": [
       "https://www.fbi.gov/wanted/vicap/missing-persons/sylvia-june-galvan/@@images/image",
       "https://www.fbi.gov/wanted/vicap/missing-persons/sylvia-june-galvan/sylvia-ajune-galvan-missing-person.jpg"
-    ],
-    "rewardCurrency": null
-  },
-  {
-    "id": "fbi-8f785c82-61d0-4cfb-a9b1-14581f7bf58e",
-    "title": "DUSTEN D. TOSCHLOG - KINGSPORT, TENNESSEE",
-    "agency": "Federal Bureau of Investigation",
-    "country": "US",
-    "regions": [
-      "Tennessee"
-    ],
-    "caseType": "ViCAP",
-    "description": "Kingsport, Tennessee March 5, 2014",
-    "reward": null,
-    "rewardText": null,
-    "status": "Information Requested",
-    "summary": "On March 5, 2014, Dusten D. Toschlog, a 38-year-old White male, disappeared from his residence in Kingsport, Tennessee. Mr. Toschlog left his residence at approximately 4:00 a.m. in his brown Chevrolet Silverado pickup (pictured above), Tennessee tags J3010D. UPDATE: the victim's vehicle was recovered in Old Fort, North Carolina (106 miles south of the victim's last known location); however, the victim is still missing.",
-    "warningMessage": null,
-    "aliases": [],
-    "dateOfBirth": null,
-    "placeOfBirth": null,
-    "sex": "Male",
-    "race": "White",
-    "nationality": null,
-    "hair": "Brown",
-    "eyes": "Blue",
-    "height": "6'1\"",
-    "weight": "230 pounds",
-    "fieldOffice": null,
-    "publishedDate": "2014-04-28",
-    "lastVerified": "2026-12-02",
-    "sourceUpdatedDate": "2026-03-15",
-    "sourceUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/dusten-d.-toschlog-1",
-    "sourceTitle": "FBI Wanted: DUSTEN D. TOSCHLOG - KINGSPORT, TENNESSEE",
-    "sourceAuthor": "Federal Bureau of Investigation",
-    "imageUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/dusten-d.-toschlog-1/@@images/image",
-    "imageUrls": [
-      "https://www.fbi.gov/wanted/vicap/missing-persons/dusten-d.-toschlog-1/@@images/image",
-      "https://www.fbi.gov/wanted/vicap/missing-persons/dusten-d.-toschlog-1/truck-recovered.jpg"
     ],
     "rewardCurrency": null
   },
@@ -85612,6 +86018,44 @@
     "rewardCurrency": null
   },
   {
+    "id": "fbi-28485090b1013108304956d0cadfe24c",
+    "title": "CRIST NELSON DAUBERMAN - SPOTSYLVANIA COUNTY, VIRGINIA",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Virginia"
+    ],
+    "caseType": "ViCAP",
+    "description": "Spotsylvania County, Virginia October 1993",
+    "reward": null,
+    "rewardText": null,
+    "status": "Information Requested",
+    "summary": "During the fall of 1993, Crist Nelson Dauberman, Sr., disappeared from his home in Spotsylvania County, Virginia. Dauberman was on disability due to Post-Traumatic Stress Disorder (PTSD). Since his disappearance, his family has not heard from him.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": "Male",
+    "race": "White",
+    "nationality": null,
+    "hair": "Brown",
+    "eyes": "Green",
+    "height": "5'10\"",
+    "weight": "213 pounds",
+    "fieldOffice": null,
+    "publishedDate": "2012-05-11",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/crist-nelson-dauberman",
+    "sourceTitle": "FBI Wanted: CRIST NELSON DAUBERMAN - SPOTSYLVANIA COUNTY, VIRGINIA",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/crist-nelson-dauberman/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/vicap/missing-persons/crist-nelson-dauberman/@@images/image"
+    ],
+    "rewardCurrency": null
+  },
+  {
     "id": "fbi-1eb5ed1a96edb8ae3160579047c0dfeb",
     "title": "CHRISTOPHER ROBERT METSOS",
     "agency": "Federal Bureau of Investigation",
@@ -87697,6 +88141,45 @@
     "imageUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/james-a.-mcquery/@@images/image",
     "imageUrls": [
       "https://www.fbi.gov/wanted/vicap/missing-persons/james-a.-mcquery/@@images/image"
+    ],
+    "rewardCurrency": null
+  },
+  {
+    "id": "fbi-772583057614387aa4e3fda49822c4cf",
+    "title": "CAROLYN SUE MARTIN - HAZEL PARK, MICHIGAN",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "Michigan"
+    ],
+    "caseType": "ViCAP",
+    "description": "(mother and son missing) Hazel Park, Michigan August 31, 1981",
+    "reward": null,
+    "rewardText": null,
+    "status": "Information Requested",
+    "summary": "Carolyn and her 2-year-old son Mark Steven Martin were last seen on 08/31/1981, in Hazel Park, Michigan as they set out to move from Madison Heights, Michigan, to San Antonio, Texas. The Victims began their journey traveling southbound on Interstate 75 and have not been heard from or seen since.",
+    "warningMessage": null,
+    "aliases": [],
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": "Female",
+    "race": "White",
+    "nationality": null,
+    "hair": "Brown",
+    "eyes": "Blue",
+    "height": "5'5\"",
+    "weight": null,
+    "fieldOffice": null,
+    "publishedDate": "2010-10-26",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-03-15",
+    "sourceUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/carolyn-sue-martin",
+    "sourceTitle": "FBI Wanted: CAROLYN SUE MARTIN - HAZEL PARK, MICHIGAN",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/vicap/missing-persons/carolyn-sue-martin/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/vicap/missing-persons/carolyn-sue-martin/@@images/image",
+      "https://www.fbi.gov/wanted/vicap/missing-persons/carolyn-sue-martin/mark_steven_martin.jpg"
     ],
     "rewardCurrency": null
   },
@@ -90530,6 +91013,51 @@
       "https://www.fbi.gov/wanted/murders/juan-carlos-mayorga/mayorga_jc4.jpg"
     ],
     "rewardCurrency": null
+  },
+  {
+    "id": "fbi-650c7a28eb26846598ea425244513814",
+    "title": "STEVEN EUGENE CLIFFORD",
+    "agency": "Federal Bureau of Investigation",
+    "country": "US",
+    "regions": [
+      "California"
+    ],
+    "caseType": "Additional Violent Crimes",
+    "description": "Unlawful Flight to Avoid Prosecution - Failure to Appear (Sexual Assault - 17 Counts)",
+    "reward": 10000,
+    "rewardText": "The FBI is offering a reward of up to $10,000 for information leading to the apprehension and conviction of Steven Eugene Clifford.",
+    "status": "Open",
+    "summary": "Steven Eugene Clifford is wanted for the alleged sexual assaults of eleven victims from 1998 through 2002. Clifford was a licensed chiropractor who operated an office in Carnelian Bay, California, for several years. In January of 2002, he was arrested by the Placer County Sheriff's Department for sexually assaulting several of his patients, including a juvenile. A seventeen count felony complaint was filed in February of 2002 in the Superior Court of California, County of Placer, alleging the sexual assault charges. Clifford pleaded \"no contest\" to three of the counts, but failed to appear for his January 28, 2003, sentencing. On August 4, 2004, a federal unlawful flight to avoid prosecution complaint was obtained in the United States District Court, Eastern District of California, Sacramento, California, based on the multiple state charges of sexual assault.",
+    "warningMessage": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
+    "aliases": [
+      "\"Geno\"",
+      "\"Doc\""
+    ],
+    "dateOfBirth": "November 22, 1953",
+    "placeOfBirth": "Sacramento, California",
+    "sex": "Male",
+    "race": "White",
+    "nationality": "American",
+    "hair": "Blond",
+    "eyes": "Blue",
+    "height": "5'10\"",
+    "weight": "165 pounds",
+    "fieldOffice": "Sacramento",
+    "publishedDate": "2010-08-31",
+    "lastVerified": "2026-12-02",
+    "sourceUpdatedDate": "2026-06-03",
+    "sourceUrl": "https://www.fbi.gov/wanted/additional/steven-eugene-clifford",
+    "sourceTitle": "FBI Wanted: STEVEN EUGENE CLIFFORD",
+    "sourceAuthor": "Federal Bureau of Investigation",
+    "imageUrl": "https://www.fbi.gov/wanted/additional/steven-eugene-clifford/@@images/image",
+    "imageUrls": [
+      "https://www.fbi.gov/wanted/additional/steven-eugene-clifford/@@images/image",
+      "https://www.fbi.gov/wanted/additional/steven-eugene-clifford/clifford_se2.jpg",
+      "https://www.fbi.gov/wanted/additional/steven-eugene-clifford/clifford_se3.jpg",
+      "https://www.fbi.gov/wanted/additional/steven-eugene-clifford/clifford_se4.jpg",
+      "https://www.fbi.gov/wanted/additional/steven-eugene-clifford/cliffordaged.jpg"
+    ],
+    "rewardCurrency": "USD"
   },
   {
     "id": "fbi-534b94b3179514e8bd779750a503c7c4",
