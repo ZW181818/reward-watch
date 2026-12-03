@@ -1,17 +1,19 @@
 {
-  "updatedAt": "2026-12-03T19:28:01.520349+00:00",
+  "updatedAt": "2026-12-03T20:41:19.988624+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2263,
+  "totalCount": 2265,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
+      "fbi",
       "rcmp-sk",
+      "fq",
       "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "cfseu-bc",
+      "rfj"
     ],
-    "updatedToday": 8,
+    "updatedToday": 10,
     "totalSources": 14
   },
   "sources": [
@@ -21,12 +23,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 1243,
+      "count": 1245,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-02T22:00:14.259519+00:00",
-      "lastSuccessAt": "2026-12-02T22:00:14.259519+00:00"
+      "durationSeconds": 1.805,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
+      "lastSuccessAt": "2026-12-03T20:41:19.988624+00:00"
     },
     {
       "id": "opp",
@@ -49,9 +51,9 @@
       "usedStaleData": true,
       "count": 7,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.18,
+      "durationSeconds": 0.111,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
+      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -62,9 +64,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-03T16:50:01.906528+00:00",
+      "durationSeconds": 0.31,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -87,10 +89,10 @@
       "success": false,
       "usedStaleData": true,
       "count": 10,
-      "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.145,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+      "durationSeconds": 0.067,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
+      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -101,8 +103,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 2.788,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
       "lastSuccessAt": "2026-12-03T19:28:01.520349+00:00"
     },
@@ -114,23 +116,23 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.215,
+      "durationSeconds": 0.181,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
+      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": null
     },
     {
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(474346 bytes read)",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-02T22:00:14.259519+00:00",
-      "lastSuccessAt": "2026-12-01T16:37:15.160967+00:00"
+      "error": null,
+      "durationSeconds": 3.962,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
+      "lastSuccessAt": "2026-12-03T20:41:19.988624+00:00"
     },
     {
       "id": "usms",
