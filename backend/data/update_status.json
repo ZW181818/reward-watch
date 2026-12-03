@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T16:50:01.906528+00:00",
+  "updatedAt": "2026-12-03T19:28:01.520349+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2263,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
-    "updatedToday": 7,
+    "updatedToday": 8,
     "totalSources": 14
   },
   "sources": [
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 95,
       "error": null,
-      "durationSeconds": 1.344,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T16:50:01.906528+00:00",
       "lastSuccessAt": "2026-12-03T16:50:01.906528+00:00"
     },
@@ -45,13 +45,13 @@
       "id": "rcmp-sk",
       "name": "Saskatchewan RCMP monthly wanted persons",
       "country": "Canada",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 7,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-02T15:04:25.578182+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "durationSeconds": 0.18,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.105,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T16:50:01.906528+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 3.438,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T16:50:01.906528+00:00",
       "lastSuccessAt": "2026-12-03T16:50:01.906528+00:00"
     },
@@ -84,13 +84,13 @@
       "id": "rcmp-bc",
       "name": "British Columbia RCMP wanted news releases",
       "country": "Canada",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 10,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-02T15:04:25.578182+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "durationSeconds": 0.145,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -101,10 +101,10 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-02T15:04:25.578182+00:00",
-      "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
+      "durationSeconds": 2.788,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
+      "lastSuccessAt": "2026-12-03T19:28:01.520349+00:00"
     },
     {
       "id": "cfseu-bc",
@@ -114,9 +114,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-02T16:22:38.701371+00:00",
+      "durationSeconds": 0.215,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-03T19:28:01.520349+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 8.575,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T16:50:01.906528+00:00",
       "lastSuccessAt": "2026-12-03T16:50:01.906528+00:00"
     },
