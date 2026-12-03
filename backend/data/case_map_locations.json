@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T22:00:17.319175+00:00",
-  "sourceFingerprint": "63bfbe62643a3ccb530e09aaf161aaf8821a1d2ec3ea5e229690d2f3b34c9e04",
+  "generatedAt": "2026-12-03T03:44:21.913541+00:00",
+  "sourceFingerprint": "72cb129da302d852e0c72cbe187bcd2012bbf502ecc35ed7e2011cf0f390f9f2",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 390,
+    "city": 392,
     "region": 177
   },
   "unresolved": [
@@ -63,6 +63,16 @@
         "approximate": false
       }
     ],
+    "uspis-20539": [
+      {
+        "label": "Cheverly, Maryland",
+        "latitude": 38.92817,
+        "longitude": -76.91581,
+        "precision": "city",
+        "locationType": "title_location",
+        "approximate": false
+      }
+    ],
     "txdps-2007": [
       {
         "label": "San Antonio, Texas",
@@ -100,6 +110,16 @@
         "longitude": -117.42908,
         "precision": "city",
         "locationType": "official_location",
+        "approximate": false
+      }
+    ],
+    "uspis-20519": [
+      {
+        "label": "San Antonio, Texas",
+        "latitude": 29.42412,
+        "longitude": -98.49363,
+        "precision": "city",
+        "locationType": "title_location",
         "approximate": false
       }
     ],
