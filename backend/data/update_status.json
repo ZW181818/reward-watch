@@ -1,19 +1,15 @@
 {
-  "updatedAt": "2026-12-03T20:41:19.988624+00:00",
+  "updatedAt": "2026-12-04T01:27:21.507668+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2265,
+  "totalCount": 2258,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "rcmp-sk",
-      "fq",
-      "rcmp-bc",
-      "cfseu-bc",
       "rfj"
     ],
-    "updatedToday": 10,
+    "updatedToday": 2,
     "totalSources": 14
   },
   "sources": [
@@ -23,12 +19,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 1245,
+      "count": 1246,
       "error": null,
-      "durationSeconds": 1.805,
+      "durationSeconds": 1.722,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
-      "lastSuccessAt": "2026-12-03T20:41:19.988624+00:00"
+      "lastAttemptAt": "2026-12-04T01:27:21.507668+00:00",
+      "lastSuccessAt": "2026-12-04T01:27:21.507668+00:00"
     },
     {
       "id": "opp",
@@ -51,8 +47,8 @@
       "usedStaleData": true,
       "count": 7,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.111,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -64,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.31,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -90,8 +86,8 @@
       "usedStaleData": true,
       "count": 10,
       "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
-      "durationSeconds": 0.067,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -116,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.181,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
       "lastSuccessAt": null
     },
@@ -129,10 +125,10 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": 3.962,
+      "durationSeconds": 2.341,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-03T20:41:19.988624+00:00",
-      "lastSuccessAt": "2026-12-03T20:41:19.988624+00:00"
+      "lastAttemptAt": "2026-12-04T01:27:21.507668+00:00",
+      "lastSuccessAt": "2026-12-04T01:27:21.507668+00:00"
     },
     {
       "id": "usms",
