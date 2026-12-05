@@ -1,24 +1,13 @@
 {
-  "updatedAt": "2026-12-05T02:42:44.151550+00:00",
+  "updatedAt": "2026-12-05T08:24:23.728823+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2267,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "opp",
-      "rcmp-sk",
-      "fq",
-      "eps",
-      "rcmp-bc",
-      "cfseu-bc",
-      "rfj",
-      "usms",
-      "ns-reward",
-      "uspis",
-      "txdps",
-      "cn-police"
+      "rfj"
     ],
     "updatedToday": 10,
     "totalSources": 14
@@ -32,10 +21,10 @@
       "usedStaleData": false,
       "count": 1246,
       "error": null,
-      "durationSeconds": 3.195,
+      "durationSeconds": 1.527,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
-      "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
+      "lastAttemptAt": "2026-12-05T08:24:23.728823+00:00",
+      "lastSuccessAt": "2026-12-05T08:24:23.728823+00:00"
     },
     {
       "id": "opp",
@@ -45,8 +34,8 @@
       "usedStaleData": false,
       "count": 95,
       "error": null,
-      "durationSeconds": 1.155,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
     },
@@ -58,8 +47,8 @@
       "usedStaleData": true,
       "count": 7,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.187,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -71,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.175,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -84,8 +73,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 3.145,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
     },
@@ -97,8 +86,8 @@
       "usedStaleData": true,
       "count": 10,
       "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
-      "durationSeconds": 0.136,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -123,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.244,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": null
     },
@@ -136,10 +125,10 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": 6.949,
+      "durationSeconds": 0.585,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
-      "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
+      "lastAttemptAt": "2026-12-05T08:24:23.728823+00:00",
+      "lastSuccessAt": "2026-12-05T08:24:23.728823+00:00"
     },
     {
       "id": "usms",
@@ -149,8 +138,8 @@
       "usedStaleData": false,
       "count": 61,
       "error": null,
-      "durationSeconds": 14.424,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
     },
@@ -162,8 +151,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 6.69,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
     },
@@ -175,8 +164,8 @@
       "usedStaleData": false,
       "count": 307,
       "error": null,
-      "durationSeconds": 145.458,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
     },
@@ -188,8 +177,8 @@
       "usedStaleData": false,
       "count": 70,
       "error": null,
-      "durationSeconds": 9.794,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
     },
@@ -201,8 +190,8 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": 144.497,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-05T02:42:44.151550+00:00",
       "lastSuccessAt": "2026-12-05T02:42:44.151550+00:00"
     }
