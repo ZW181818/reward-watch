@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-07T15:08:22.903688+00:00",
+  "updatedAt": "2026-12-07T20:58:38.118737+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2265,
   "batch": {
-    "name": "us-postal",
+    "name": "us-justice",
     "requestedSources": [
-      "uspis"
+      "usms",
+      "txdps"
     ],
     "updatedToday": 10,
     "totalSources": 14
@@ -137,10 +138,10 @@
       "usedStaleData": false,
       "count": 61,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-07T02:06:49.008940+00:00",
-      "lastSuccessAt": "2026-12-07T02:06:49.008940+00:00"
+      "durationSeconds": 8.213,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-07T20:58:38.118737+00:00",
+      "lastSuccessAt": "2026-12-07T20:58:38.118737+00:00"
     },
     {
       "id": "ns-reward",
@@ -163,8 +164,8 @@
       "usedStaleData": false,
       "count": 307,
       "error": null,
-      "durationSeconds": 195.325,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-07T15:08:22.903688+00:00",
       "lastSuccessAt": "2026-12-07T15:08:22.903688+00:00"
     },
@@ -176,10 +177,10 @@
       "usedStaleData": false,
       "count": 70,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-07T02:06:49.008940+00:00",
-      "lastSuccessAt": "2026-12-07T02:06:49.008940+00:00"
+      "durationSeconds": 5.542,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-07T20:58:38.118737+00:00",
+      "lastSuccessAt": "2026-12-07T20:58:38.118737+00:00"
     },
     {
       "id": "cn-police",
