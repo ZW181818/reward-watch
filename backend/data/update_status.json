@@ -1,17 +1,22 @@
 {
-  "updatedAt": "2026-12-08T06:03:53.534369+00:00",
+  "updatedAt": "2026-12-08T06:55:50.635385+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2265,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
+      "fbi",
       "rcmp-sk",
+      "fq",
       "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "cfseu-bc",
+      "rfj",
+      "usms",
+      "uspis",
+      "txdps"
     ],
-    "updatedToday": 5,
+    "updatedToday": 9,
     "totalSources": 14
   },
   "sources": [
@@ -23,10 +28,10 @@
       "usedStaleData": false,
       "count": 1244,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-07T08:54:41.015367+00:00",
-      "lastSuccessAt": "2026-12-07T08:54:41.015367+00:00"
+      "durationSeconds": 3.324,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
+      "lastSuccessAt": "2026-12-08T06:55:50.635385+00:00"
     },
     {
       "id": "opp",
@@ -49,9 +54,9 @@
       "usedStaleData": true,
       "count": 7,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.144,
+      "durationSeconds": 0.247,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-08T06:03:53.534369+00:00",
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -62,9 +67,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T03:46:17.885143+00:00",
+      "durationSeconds": 0.1,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -87,10 +92,10 @@
       "success": false,
       "usedStaleData": true,
       "count": 10,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
-      "durationSeconds": 0.102,
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "durationSeconds": 0.252,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-08T06:03:53.534369+00:00",
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -101,8 +106,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 3.114,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-08T06:03:53.534369+00:00",
       "lastSuccessAt": "2026-12-08T06:03:53.534369+00:00"
     },
@@ -114,9 +119,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.166,
+      "durationSeconds": 0.345,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-08T06:03:53.534369+00:00",
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
       "lastSuccessAt": null
     },
     {
@@ -126,10 +131,10 @@
       "success": false,
       "usedStaleData": true,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(335099 bytes read)",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-07T08:54:41.015367+00:00",
+      "error": "IncompleteRead: IncompleteRead(267684 bytes read)",
+      "durationSeconds": 9.716,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
       "lastSuccessAt": "2026-12-07T02:06:49.008940+00:00"
     },
     {
@@ -140,10 +145,10 @@
       "usedStaleData": false,
       "count": 61,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-07T20:58:38.118737+00:00",
-      "lastSuccessAt": "2026-12-07T20:58:38.118737+00:00"
+      "durationSeconds": 14.899,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
+      "lastSuccessAt": "2026-12-08T06:55:50.635385+00:00"
     },
     {
       "id": "ns-reward",
@@ -166,10 +171,10 @@
       "usedStaleData": false,
       "count": 307,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-07T15:08:22.903688+00:00",
-      "lastSuccessAt": "2026-12-07T15:08:22.903688+00:00"
+      "durationSeconds": 178.686,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
+      "lastSuccessAt": "2026-12-08T06:55:50.635385+00:00"
     },
     {
       "id": "txdps",
@@ -179,10 +184,10 @@
       "usedStaleData": false,
       "count": 70,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-07T20:58:38.118737+00:00",
-      "lastSuccessAt": "2026-12-07T20:58:38.118737+00:00"
+      "durationSeconds": 5.943,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
+      "lastSuccessAt": "2026-12-08T06:55:50.635385+00:00"
     },
     {
       "id": "cn-police",
