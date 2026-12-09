@@ -1,17 +1,23 @@
 {
-  "updatedAt": "2026-12-09T03:40:08.716720+00:00",
+  "updatedAt": "2026-12-09T05:02:59.445827+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2266,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
+      "fbi",
       "rcmp-sk",
+      "fq",
       "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "cfseu-bc",
+      "rfj",
+      "usms",
+      "uspis",
+      "txdps",
+      "cn-police"
     ],
-    "updatedToday": 4,
+    "updatedToday": 9,
     "totalSources": 14
   },
   "sources": [
@@ -23,10 +29,10 @@
       "usedStaleData": false,
       "count": 1244,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T11:15:05.999935+00:00",
-      "lastSuccessAt": "2026-12-08T11:15:05.999935+00:00"
+      "durationSeconds": 1.644,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
+      "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     },
     {
       "id": "opp",
@@ -49,9 +55,9 @@
       "usedStaleData": true,
       "count": 7,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.25,
+      "durationSeconds": 0.103,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -62,9 +68,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-09T00:56:52.940819+00:00",
+      "durationSeconds": 0.077,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -88,9 +94,9 @@
       "usedStaleData": true,
       "count": 10,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.244,
+      "durationSeconds": 0.081,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -101,8 +107,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 3.19,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
       "lastSuccessAt": "2026-12-09T03:40:08.716720+00:00"
     },
@@ -114,9 +120,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.329,
+      "durationSeconds": 0.222,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": null
     },
     {
@@ -127,10 +133,10 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T11:15:05.999935+00:00",
-      "lastSuccessAt": "2026-12-08T11:15:05.999935+00:00"
+      "durationSeconds": 2.225,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
+      "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     },
     {
       "id": "usms",
@@ -140,10 +146,10 @@
       "usedStaleData": false,
       "count": 61,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T19:43:32.310001+00:00",
-      "lastSuccessAt": "2026-12-08T19:43:32.310001+00:00"
+      "durationSeconds": 11.088,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
+      "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     },
     {
       "id": "ns-reward",
@@ -162,13 +168,13 @@
       "id": "uspis",
       "name": "U.S. Postal Inspection Service wanted posters with cash rewards",
       "country": "US",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 307,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T15:27:26.838136+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "durationSeconds": 76.373,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-08T15:27:26.838136+00:00"
     },
     {
@@ -179,10 +185,10 @@
       "usedStaleData": false,
       "count": 70,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T19:43:32.310001+00:00",
-      "lastSuccessAt": "2026-12-08T19:43:32.310001+00:00"
+      "durationSeconds": 10.226,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
+      "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     },
     {
       "id": "cn-police",
@@ -192,10 +198,10 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T22:19:41.729081+00:00",
-      "lastSuccessAt": "2026-12-08T22:19:41.729081+00:00"
+      "durationSeconds": 114.253,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
+      "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     }
   ]
 }
