@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T00:56:52.940819+00:00",
+  "updatedAt": "2026-12-09T03:40:08.716720+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2266,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
-    "updatedToday": 3,
+    "updatedToday": 4,
     "totalSources": 14
   },
   "sources": [
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 1.028,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T00:56:52.940819+00:00",
       "lastSuccessAt": "2026-12-09T00:56:52.940819+00:00"
     },
@@ -49,9 +49,9 @@
       "usedStaleData": true,
       "count": 7,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
+      "durationSeconds": 0.25,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.105,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T00:56:52.940819+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 3.803,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T00:56:52.940819+00:00",
       "lastSuccessAt": "2026-12-09T00:56:52.940819+00:00"
     },
@@ -88,9 +88,9 @@
       "usedStaleData": true,
       "count": 10,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
+      "durationSeconds": 0.244,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
     {
@@ -101,10 +101,10 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T06:03:53.534369+00:00",
-      "lastSuccessAt": "2026-12-08T06:03:53.534369+00:00"
+      "durationSeconds": 3.19,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
+      "lastSuccessAt": "2026-12-09T03:40:08.716720+00:00"
     },
     {
       "id": "cfseu-bc",
@@ -114,9 +114,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-08T06:55:50.635385+00:00",
+      "durationSeconds": 0.329,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-09T03:40:08.716720+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 5.455,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T00:56:52.940819+00:00",
       "lastSuccessAt": "2026-12-09T00:56:52.940819+00:00"
     },
