@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T17:51:53.363037+00:00",
-  "totalCases": 2266,
-  "sourceRecords": 2305,
+  "generatedAt": "2026-12-09T22:43:33.986471+00:00",
+  "totalCases": 2267,
+  "sourceRecords": 2306,
   "multiSourceCases": 38,
   "countries": {
     "Canada": 261,
     "China": 122,
-    "US": 1883
+    "US": 1884
   },
   "statuses": {
     "Closed": 4,
     "Information Requested": 1423,
-    "Open": 839
+    "Open": 840
   },
   "sources": {
     "CFSEU-BC": 3,
@@ -26,7 +26,7 @@
     "Prince George RCMP": 5,
     "Saskatchewan RCMP": 7,
     "Terrace RCMP": 1,
-    "Texas Department of Public Safety": 70,
+    "Texas Department of Public Safety": 71,
     "U.S. Department of State - Rewards for Justice": 240,
     "U.S. Marshals Service": 61,
     "United States Postal Inspection Service": 307,
@@ -43,18 +43,18 @@
     "龙岩市公安局": 43
   },
   "rewards": {
-    "published": 1497,
+    "published": 1498,
     "notPublished": 769,
     "maximum": 25000000,
     "currencies": {
       "CAD": 207,
       "CNY": 122,
-      "USD": 1168
+      "USD": 1169
     }
   },
   "images": {
     "casesWithoutPrimaryImage": 0,
-    "localPrimaryImages": 192,
+    "localPrimaryImages": 193,
     "remotePrimaryImages": 2074
   },
   "regions": {

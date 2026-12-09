@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T00:56:56.321901+00:00",
-  "sourceFingerprint": "784d6d2bb9faa3884fe4a43594ffd6d9388dfec575b5d3bdd54a95ab7bff1b7b",
+  "generatedAt": "2026-12-09T22:43:38.387091+00:00",
+  "sourceFingerprint": "7e8cad1847c555f98e898d93b418fddd807756821a490754f3d6f1ab7e6e551e",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 394,
-    "region": 176
+    "city": 395,
+    "region": 177
   },
   "unresolved": [
     "Ahtahkakoop Cree Nation, Saskatchewan",
@@ -12,7 +12,6 @@
     "Big River First Nation, Saskatchewan",
     "Caret, Virginia",
     "Cary, Mississippi",
-    "Colony Ridge, Texas",
     "Colorado, Wyoming",
     "Columbia, District of Columbia",
     "Cote First Nation, Saskatchewan",
@@ -53,6 +52,16 @@
     "Witchekan Lake First Nation, Saskatchewan"
   ],
   "cases": {
+    "txdps-2010": [
+      {
+        "label": "Nacogdoches, Texas",
+        "latitude": 31.60351,
+        "longitude": -94.65549,
+        "precision": "city",
+        "locationType": "official_location",
+        "approximate": false
+      }
+    ],
     "txdps-2009": [
       {
         "label": "Edinburg, Texas",
@@ -831,6 +840,16 @@
         "precision": "city",
         "locationType": "official_location",
         "approximate": false
+      }
+    ],
+    "txdps-1883": [
+      {
+        "label": "Texas",
+        "latitude": 31.0545,
+        "longitude": -97.5635,
+        "precision": "region",
+        "locationType": "broad_region",
+        "approximate": true
       }
     ],
     "txdps-215": [

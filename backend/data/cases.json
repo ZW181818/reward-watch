@@ -1,5 +1,51 @@
 [
   {
+    "id": "txdps-2010",
+    "title": "Jessica Ann Bishop",
+    "agency": "Texas Department of Public Safety",
+    "country": "US",
+    "regions": [
+      "Texas"
+    ],
+    "caseType": "Wanted Sex Offender",
+    "description": "Failure to Comply with Sex Offender Registration Requirements, Probation Violation (Original Offenses: Poss. of CS, Credit/Debit Card Abuse)",
+    "reward": 5000,
+    "rewardText": "Up To $5,000 Reward",
+    "status": "Open",
+    "summary": "Jessica Ann BISHOP is a convicted sex offender required to register annually. She has ties to Nacogdoches, Montague, Clay, and Angelina Counties, including the cities of Nacogdoches, Montague, Nocona, Bowie, and Huntington Texas. In 2003, BISHOP was convicted of Aggravated Sexual Assault following an incident with a 13-year-old girl and subsequently sentenced to 7 years' incarceration. BISHOP has an extensive criminal history that also includes convictions of Engaging in Organized Criminal Activity, Prohibited Substance in a Correctional Facility, Theft of Property, Credit Card or Debit Card Abuse, and Possession of a Controlled Substance. On July 31, 2026, a warrant was issued out of Tarrant County for BISHOP 's arrest for Probation Violation (Original Offense: Possession of a Controlled Substance). On August 3, 2026, a warrant was issued out of Montague County for her arrest for Probation Violation (Original Offense: Credit Card or Debit Card Abuse). On September 10, 2026, warrants were issued out of Nacogdoches County for BISHOP 's arrest for Failure to Comply with Sex Offender Registration Requirements, along with Failure to Appear (Resisting Arrest and Evading Arrest).",
+    "warningMessage": "Do not approach or attempt to apprehend any individual. Submit information directly to the Texas Department of Public Safety.",
+    "aliases": [
+      "Jessie Bishop"
+    ],
+    "age": null,
+    "dateOfBirth": "4/24/1985",
+    "placeOfBirth": null,
+    "sex": "Female",
+    "race": "White",
+    "nationality": null,
+    "hair": null,
+    "eyes": null,
+    "height": "5'2\"",
+    "weight": "110",
+    "locations": "Nacogdoches, Texas",
+    "distinguishingFeatures": "Discoloration to Left Leg/Left Thigh. Mole on the Abdomen. Scars on Left Finger, Left Knee, Left Wrist, Right Arm. Tattoos on Abdomen, Left Ankle, Left Hand, Left Wrist, Left Forearm, Neck, Right Wrist, Right Forearm, Upper Left Arm, Upper Right Arm.",
+    "fieldOffice": "Texas",
+    "publishedDate": "2026-12-09",
+    "lastVerified": "2026-12-09",
+    "sourceUpdatedDate": null,
+    "sourceUrl": "https://www.dps.texas.gov/Texas10MostWanted/MostWanted/SexOffenderDetails?id=2010",
+    "sourceTitle": "Texas DPS Most Wanted: Jessica Ann Bishop",
+    "sourceAuthor": "Texas Department of Public Safety",
+    "imageUrl": "/media/texas-dps/txdps-2010-1.jpg",
+    "imageUrls": [
+      "/media/texas-dps/txdps-2010-1.jpg",
+      "/media/texas-dps/txdps-2010-2.jpg",
+      "/media/texas-dps/txdps-2010-3.jpg",
+      "/media/texas-dps/txdps-2010-4.jpg"
+    ],
+    "rewardCurrency": "USD"
+  },
+  {
     "id": "txdps-2009",
     "title": "Bryen Alexander Carbajal",
     "agency": "Texas Department of Public Safety",
@@ -5957,7 +6003,7 @@
       "Texas"
     ],
     "caseType": "Wanted Person",
-    "description": "Murder",
+    "description": "Capital Murder of Multiple People, Aggravated Assault w/ Deadly Weapon (x4), Interstate Flight to Avoid Prosecution",
     "reward": 7500,
     "rewardText": "Up To $7,500 Reward",
     "status": "Open",
@@ -5978,7 +6024,7 @@
     "eyes": null,
     "height": "5'8\"",
     "weight": "180",
-    "locations": "Colony Ridge, Texas",
+    "locations": "Texas",
     "distinguishingFeatures": "None Reported",
     "fieldOffice": "Texas",
     "publishedDate": "2026-08-05",
