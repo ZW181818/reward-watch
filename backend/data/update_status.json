@@ -1,21 +1,13 @@
 {
-  "updatedAt": "2026-12-09T05:02:59.445827+00:00",
+  "updatedAt": "2026-12-09T11:57:28.493169+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2266,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "rcmp-sk",
-      "fq",
-      "rcmp-bc",
-      "cfseu-bc",
-      "rfj",
-      "usms",
-      "uspis",
-      "txdps",
-      "cn-police"
+      "rfj"
     ],
     "updatedToday": 9,
     "totalSources": 14
@@ -29,10 +21,10 @@
       "usedStaleData": false,
       "count": 1244,
       "error": null,
-      "durationSeconds": 1.644,
+      "durationSeconds": 3.507,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
-      "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
+      "lastAttemptAt": "2026-12-09T11:57:28.493169+00:00",
+      "lastSuccessAt": "2026-12-09T11:57:28.493169+00:00"
     },
     {
       "id": "opp",
@@ -55,8 +47,8 @@
       "usedStaleData": true,
       "count": 7,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.103,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -68,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.077,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -94,8 +86,8 @@
       "usedStaleData": true,
       "count": 10,
       "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "durationSeconds": 0.081,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-02T15:04:25.578182+00:00"
     },
@@ -120,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.222,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": null
     },
@@ -129,13 +121,13 @@
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 240,
-      "error": null,
-      "durationSeconds": 2.225,
+      "error": "IncompleteRead: IncompleteRead(243556 bytes read)",
+      "durationSeconds": 2.081,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
+      "lastAttemptAt": "2026-12-09T11:57:28.493169+00:00",
       "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     },
     {
@@ -146,8 +138,8 @@
       "usedStaleData": false,
       "count": 61,
       "error": null,
-      "durationSeconds": 11.088,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     },
@@ -172,8 +164,8 @@
       "usedStaleData": true,
       "count": 307,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": 76.373,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-08T15:27:26.838136+00:00"
     },
@@ -185,8 +177,8 @@
       "usedStaleData": false,
       "count": 70,
       "error": null,
-      "durationSeconds": 10.226,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     },
@@ -198,8 +190,8 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": 114.253,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-09T05:02:59.445827+00:00",
       "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
     }
