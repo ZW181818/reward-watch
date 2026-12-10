@@ -1,13 +1,12 @@
 {
-  "updatedAt": "2026-12-10T14:50:21.818220+00:00",
+  "updatedAt": "2026-12-10T19:43:27.415088+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2267,
+  "totalCount": 2265,
   "batch": {
-    "name": "us-core",
+    "name": "us-postal",
     "requestedSources": [
-      "fbi",
-      "rfj"
+      "uspis"
     ],
     "updatedToday": 12,
     "totalSources": 14
@@ -19,10 +18,10 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 1245,
+      "count": 1243,
       "error": null,
-      "durationSeconds": 2.375,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-10T14:50:21.818220+00:00",
       "lastSuccessAt": "2026-12-10T14:50:21.818220+00:00"
     },
@@ -125,8 +124,8 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": 2.036,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-10T14:50:21.818220+00:00",
       "lastSuccessAt": "2026-12-10T14:50:21.818220+00:00"
     },
@@ -162,12 +161,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 308,
+      "count": 306,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
-      "lastSuccessAt": "2026-12-10T09:09:33.153262+00:00"
+      "durationSeconds": 703.505,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-10T19:43:27.415088+00:00",
+      "lastSuccessAt": "2026-12-10T19:43:27.415088+00:00"
     },
     {
       "id": "txdps",

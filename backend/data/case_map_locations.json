@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T14:50:25.771952+00:00",
-  "sourceFingerprint": "4a09dabd0048049b20abf9b530d3d86517283b95ebb74429a55316c6505af57a",
+  "generatedAt": "2026-12-10T19:43:30.458805+00:00",
+  "sourceFingerprint": "897a3ad5af942096511907b273bebb64d8ca3c76bf59f0e12acda39a10d8fbbb",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 395,
+    "city": 393,
     "region": 177
   },
   "unresolved": [
@@ -2597,16 +2597,6 @@
         "approximate": false
       }
     ],
-    "uspis-16942": [
-      {
-        "label": "Dublin, California",
-        "latitude": 37.70215,
-        "longitude": -121.93579,
-        "precision": "city",
-        "locationType": "title_location",
-        "approximate": false
-      }
-    ],
     "usms-isaiah-daqwon-harris": [
       {
         "label": "Hampton, Virginia",
@@ -2880,16 +2870,6 @@
         "label": "Edmonds, Washington",
         "latitude": 47.81065,
         "longitude": -122.37736,
-        "precision": "city",
-        "locationType": "title_location",
-        "approximate": false
-      }
-    ],
-    "uspis-16180": [
-      {
-        "label": "Riverside, California",
-        "latitude": 33.95335,
-        "longitude": -117.39616,
         "precision": "city",
         "locationType": "title_location",
         "approximate": false
