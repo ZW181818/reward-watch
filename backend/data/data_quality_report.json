@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T05:13:48.106875+00:00",
+  "generatedAt": "2026-12-10T07:33:34.546138+00:00",
   "totalCases": 2267,
   "sourceRecords": 2306,
   "multiSourceCases": 38,
@@ -23,9 +23,10 @@
     "Nova Scotia Department of Justice": 118,
     "Oceanside RCMP": 1,
     "Ontario Provincial Police": 96,
-    "Prince George RCMP": 5,
-    "Saskatchewan RCMP": 7,
-    "Terrace RCMP": 1,
+    "Prince George RCMP": 7,
+    "Saskatchewan RCMP": 3,
+    "Sunshine Coast RCMP": 1,
+    "Terrace RCMP": 2,
     "Texas Department of Public Safety": 71,
     "U.S. Department of State - Rewards for Justice": 240,
     "U.S. Marshals Service": 61,
@@ -63,9 +64,7 @@
   "freshness": {
     "allSourcesFresh": false,
     "staleSources": [
-      "rcmp-sk",
       "fq",
-      "rcmp-bc",
       "cfseu-bc",
       "rfj",
       "uspis"
