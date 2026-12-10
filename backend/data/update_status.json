@@ -1,20 +1,15 @@
 {
-  "updatedAt": "2026-12-10T09:09:33.153262+00:00",
+  "updatedAt": "2026-12-10T14:50:21.818220+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2268,
+  "totalCount": 2267,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "fq",
-      "cfseu-bc",
-      "rfj",
-      "usms",
-      "uspis",
-      "txdps"
+      "rfj"
     ],
-    "updatedToday": 11,
+    "updatedToday": 12,
     "totalSources": 14
   },
   "sources": [
@@ -24,12 +19,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 1244,
+      "count": 1245,
       "error": null,
-      "durationSeconds": 2.953,
+      "durationSeconds": 2.375,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
-      "lastSuccessAt": "2026-12-10T09:09:33.153262+00:00"
+      "lastAttemptAt": "2026-12-10T14:50:21.818220+00:00",
+      "lastSuccessAt": "2026-12-10T14:50:21.818220+00:00"
     },
     {
       "id": "opp",
@@ -65,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.116,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -117,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.287,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
       "lastSuccessAt": null
     },
@@ -126,14 +121,14 @@
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(400292 bytes read)",
-      "durationSeconds": 6.104,
+      "error": null,
+      "durationSeconds": 2.036,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
-      "lastSuccessAt": "2026-12-09T05:02:59.445827+00:00"
+      "lastAttemptAt": "2026-12-10T14:50:21.818220+00:00",
+      "lastSuccessAt": "2026-12-10T14:50:21.818220+00:00"
     },
     {
       "id": "usms",
@@ -143,8 +138,8 @@
       "usedStaleData": false,
       "count": 61,
       "error": null,
-      "durationSeconds": 10.522,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
       "lastSuccessAt": "2026-12-10T09:09:33.153262+00:00"
     },
@@ -169,8 +164,8 @@
       "usedStaleData": false,
       "count": 308,
       "error": null,
-      "durationSeconds": 587.364,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
       "lastSuccessAt": "2026-12-10T09:09:33.153262+00:00"
     },
@@ -182,8 +177,8 @@
       "usedStaleData": false,
       "count": 71,
       "error": null,
-      "durationSeconds": 10.246,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-10T09:09:33.153262+00:00",
       "lastSuccessAt": "2026-12-10T09:09:33.153262+00:00"
     },

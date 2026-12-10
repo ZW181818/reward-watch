@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T09:09:33.153262+00:00",
-  "totalCases": 2268,
-  "sourceRecords": 2307,
+  "generatedAt": "2026-12-10T14:50:21.818220+00:00",
+  "totalCases": 2267,
+  "sourceRecords": 2306,
   "multiSourceCases": 38,
   "countries": {
     "Canada": 261,
     "China": 122,
-    "US": 1885
+    "US": 1884
   },
   "statuses": {
     "Closed": 4,
-    "Information Requested": 1424,
+    "Information Requested": 1423,
     "Open": 840
   },
   "sources": {
     "CFSEU-BC": 3,
     "Edmonton Police Service": 9,
-    "Federal Bureau of Investigation": 1244,
+    "Federal Bureau of Investigation": 1243,
     "Fort St. John RCMP": 2,
     "Fugitifs Quebec": 16,
     "Nova Scotia Department of Justice": 118,
@@ -45,7 +45,7 @@
   },
   "rewards": {
     "published": 1499,
-    "notPublished": 769,
+    "notPublished": 768,
     "maximum": 25000000,
     "currencies": {
       "CAD": 207,
@@ -56,7 +56,7 @@
   "images": {
     "casesWithoutPrimaryImage": 0,
     "localPrimaryImages": 193,
-    "remotePrimaryImages": 2075
+    "remotePrimaryImages": 2074
   },
   "regions": {
     "casesWithoutRegion": 45
@@ -65,8 +65,7 @@
     "allSourcesFresh": false,
     "staleSources": [
       "fq",
-      "cfseu-bc",
-      "rfj"
+      "cfseu-bc"
     ]
   },
   "checks": {
