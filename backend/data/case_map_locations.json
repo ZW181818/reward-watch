@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T00:35:16.709554+00:00",
-  "sourceFingerprint": "eaf0ff9cfdd00c6b7c5c7665ca332e4f96059f0903245c964b523856cf66fc95",
+  "generatedAt": "2026-12-11T09:08:43.247638+00:00",
+  "sourceFingerprint": "05257b2d0dde1e63fa10f8e188c2cf864b2cbcb1b640cad852c5612e216cecaa",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 393,
+    "city": 392,
     "region": 178
   },
   "unresolved": [
@@ -46,16 +46,6 @@
         "label": "Norfolk, Virginia",
         "latitude": 36.84681,
         "longitude": -76.28522,
-        "precision": "city",
-        "locationType": "official_location",
-        "approximate": false
-      }
-    ],
-    "rcmp-bc-4359552-dennis-wayne-joseph-tylee": [
-      {
-        "label": "Prince George, British Columbia",
-        "latitude": 53.9166,
-        "longitude": -122.75301,
         "precision": "city",
         "locationType": "official_location",
         "approximate": false

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T07:16:30.403303+00:00",
-  "totalCases": 2266,
-  "sourceRecords": 2305,
+  "generatedAt": "2026-12-11T09:08:40.320647+00:00",
+  "totalCases": 2265,
+  "sourceRecords": 2304,
   "multiSourceCases": 38,
   "countries": {
-    "Canada": 261,
+    "Canada": 260,
     "China": 122,
     "US": 1883
   },
   "statuses": {
     "Closed": 4,
     "Information Requested": 1421,
-    "Open": 841
+    "Open": 840
   },
   "sources": {
     "CFSEU-BC": 3,
@@ -23,7 +23,7 @@
     "Nova Scotia Department of Justice": 118,
     "Oceanside RCMP": 1,
     "Ontario Provincial Police": 96,
-    "Prince George RCMP": 7,
+    "Prince George RCMP": 6,
     "Saskatchewan RCMP": 3,
     "Sunshine Coast RCMP": 1,
     "Terrace RCMP": 2,
@@ -45,7 +45,7 @@
   },
   "rewards": {
     "published": 1498,
-    "notPublished": 768,
+    "notPublished": 767,
     "maximum": 25000000,
     "currencies": {
       "CAD": 207,
@@ -56,7 +56,7 @@
   "images": {
     "casesWithoutPrimaryImage": 0,
     "localPrimaryImages": 193,
-    "remotePrimaryImages": 2073
+    "remotePrimaryImages": 2072
   },
   "regions": {
     "casesWithoutRegion": 45
