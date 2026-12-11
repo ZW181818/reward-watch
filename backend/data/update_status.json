@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-11T09:08:40.320647+00:00",
+  "updatedAt": "2026-12-11T10:35:35.987493+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2265,
+  "totalCount": 2267,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
-      "rcmp-sk",
-      "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "fbi",
+      "fq",
+      "cfseu-bc",
+      "rfj",
+      "uspis"
     ],
-    "updatedToday": 9,
+    "updatedToday": 11,
     "totalSources": 14
   },
   "sources": [
@@ -21,12 +22,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 1243,
+      "count": 1245,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-10T14:50:21.818220+00:00",
-      "lastSuccessAt": "2026-12-10T14:50:21.818220+00:00"
+      "durationSeconds": 2.273,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-11T10:35:35.987493+00:00",
+      "lastSuccessAt": "2026-12-11T10:35:35.987493+00:00"
     },
     {
       "id": "opp",
@@ -49,8 +50,8 @@
       "usedStaleData": false,
       "count": 3,
       "error": null,
-      "durationSeconds": 0.471,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-11T09:08:40.320647+00:00",
       "lastSuccessAt": "2026-12-11T09:08:40.320647+00:00"
     },
@@ -62,9 +63,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-11T07:16:30.403303+00:00",
+      "durationSeconds": 0.105,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-11T10:35:35.987493+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -88,8 +89,8 @@
       "usedStaleData": false,
       "count": 13,
       "error": null,
-      "durationSeconds": 8.974,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-11T09:08:40.320647+00:00",
       "lastSuccessAt": "2026-12-11T09:08:40.320647+00:00"
     },
@@ -101,8 +102,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 3.198,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-11T09:08:40.320647+00:00",
       "lastSuccessAt": "2026-12-11T09:08:40.320647+00:00"
     },
@@ -114,9 +115,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.156,
+      "durationSeconds": 0.224,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-11T09:08:40.320647+00:00",
+      "lastAttemptAt": "2026-12-11T10:35:35.987493+00:00",
       "lastSuccessAt": null
     },
     {
@@ -127,10 +128,10 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-10T14:50:21.818220+00:00",
-      "lastSuccessAt": "2026-12-10T14:50:21.818220+00:00"
+      "durationSeconds": 4.612,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-11T10:35:35.987493+00:00",
+      "lastSuccessAt": "2026-12-11T10:35:35.987493+00:00"
     },
     {
       "id": "usms",
@@ -162,13 +163,13 @@
       "id": "uspis",
       "name": "U.S. Postal Inspection Service wanted posters with cash rewards",
       "country": "US",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 306,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-10T19:43:27.415088+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "durationSeconds": 74.835,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-11T10:35:35.987493+00:00",
       "lastSuccessAt": "2026-12-10T19:43:27.415088+00:00"
     },
     {
