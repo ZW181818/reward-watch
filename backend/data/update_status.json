@@ -1,16 +1,13 @@
 {
-  "updatedAt": "2026-12-12T10:43:11.083328+00:00",
+  "updatedAt": "2026-12-12T15:03:59.951599+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2264,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "fq",
-      "cfseu-bc",
-      "rfj",
-      "uspis"
+      "rfj"
     ],
     "updatedToday": 11,
     "totalSources": 14
@@ -24,10 +21,10 @@
       "usedStaleData": false,
       "count": 1245,
       "error": null,
-      "durationSeconds": 1.279,
+      "durationSeconds": 3.157,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-12T10:43:11.083328+00:00",
-      "lastSuccessAt": "2026-12-12T10:43:11.083328+00:00"
+      "lastAttemptAt": "2026-12-12T15:03:59.951599+00:00",
+      "lastSuccessAt": "2026-12-12T15:03:59.951599+00:00"
     },
     {
       "id": "opp",
@@ -63,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.063,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-12T10:43:11.083328+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -115,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.109,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-12T10:43:11.083328+00:00",
       "lastSuccessAt": null
     },
@@ -128,10 +125,10 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": 5.065,
+      "durationSeconds": 0.563,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-12T10:43:11.083328+00:00",
-      "lastSuccessAt": "2026-12-12T10:43:11.083328+00:00"
+      "lastAttemptAt": "2026-12-12T15:03:59.951599+00:00",
+      "lastSuccessAt": "2026-12-12T15:03:59.951599+00:00"
     },
     {
       "id": "usms",
@@ -167,8 +164,8 @@
       "usedStaleData": true,
       "count": 306,
       "error": "HTTPError: HTTP Error 502: Bad Gateway",
-      "durationSeconds": 45.357,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-12T10:43:11.083328+00:00",
       "lastSuccessAt": "2026-12-10T19:43:27.415088+00:00"
     },
