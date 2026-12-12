@@ -1,14 +1,15 @@
 {
-  "updatedAt": "2026-12-11T20:46:34.285721+00:00",
+  "updatedAt": "2026-12-12T00:46:19.318008+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2267,
+  "totalCount": 2265,
   "batch": {
-    "name": "us-postal",
+    "name": "us-justice",
     "requestedSources": [
-      "uspis"
+      "usms",
+      "txdps"
     ],
-    "updatedToday": 11,
+    "updatedToday": 2,
     "totalSources": 14
   },
   "sources": [
@@ -137,10 +138,10 @@
       "usedStaleData": false,
       "count": 62,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-11T00:35:12.887787+00:00",
-      "lastSuccessAt": "2026-12-11T00:35:12.887787+00:00"
+      "durationSeconds": 17.471,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-12T00:46:19.318008+00:00",
+      "lastSuccessAt": "2026-12-12T00:46:19.318008+00:00"
     },
     {
       "id": "ns-reward",
@@ -163,8 +164,8 @@
       "usedStaleData": true,
       "count": 306,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": 78.452,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-11T20:46:34.285721+00:00",
       "lastSuccessAt": "2026-12-10T19:43:27.415088+00:00"
     },
@@ -174,12 +175,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 71,
+      "count": 69,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-11T00:35:12.887787+00:00",
-      "lastSuccessAt": "2026-12-11T00:35:12.887787+00:00"
+      "durationSeconds": 8.681,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-12T00:46:19.318008+00:00",
+      "lastSuccessAt": "2026-12-12T00:46:19.318008+00:00"
     },
     {
       "id": "cn-police",
