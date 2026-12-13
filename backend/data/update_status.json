@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T05:43:02.582517+00:00",
+  "updatedAt": "2026-12-13T07:30:28.433872+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2264,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
-    "updatedToday": 4,
+    "updatedToday": 6,
     "totalSources": 14
   },
   "sources": [
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 1.572,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-13T05:43:02.582517+00:00",
       "lastSuccessAt": "2026-12-13T05:43:02.582517+00:00"
     },
@@ -49,10 +49,10 @@
       "usedStaleData": false,
       "count": 3,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-12T09:27:15.904223+00:00",
-      "lastSuccessAt": "2026-12-12T09:27:15.904223+00:00"
+      "durationSeconds": 1.218,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-13T07:30:28.433872+00:00",
+      "lastSuccessAt": "2026-12-13T07:30:28.433872+00:00"
     },
     {
       "id": "fq",
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.079,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-13T05:43:02.582517+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 1.775,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-13T05:43:02.582517+00:00",
       "lastSuccessAt": "2026-12-13T05:43:02.582517+00:00"
     },
@@ -88,22 +88,22 @@
       "usedStaleData": false,
       "count": 12,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-12T09:27:15.904223+00:00",
-      "lastSuccessAt": "2026-12-12T09:27:15.904223+00:00"
+      "durationSeconds": 7.931,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-13T07:30:28.433872+00:00",
+      "lastSuccessAt": "2026-12-13T07:30:28.433872+00:00"
     },
     {
       "id": "vpd",
       "name": "Vancouver Police wanted news releases",
       "country": "Canada",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 2,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-12T09:27:15.904223+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "durationSeconds": 0.144,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-13T07:30:28.433872+00:00",
       "lastSuccessAt": "2026-12-12T09:27:15.904223+00:00"
     },
     {
@@ -113,10 +113,10 @@
       "success": false,
       "usedStaleData": true,
       "count": 3,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-12T10:43:11.083328+00:00",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "durationSeconds": 0.188,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-13T07:30:28.433872+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 9.226,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-13T05:43:02.582517+00:00",
       "lastSuccessAt": "2026-12-13T05:43:02.582517+00:00"
     },
