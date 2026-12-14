@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:44:54.631202+00:00",
-  "totalCases": 2264,
-  "sourceRecords": 2303,
+  "generatedAt": "2026-12-14T09:18:12.302815+00:00",
+  "totalCases": 2267,
+  "sourceRecords": 2306,
   "multiSourceCases": 38,
   "countries": {
     "Canada": 259,
     "China": 122,
-    "US": 1883
+    "US": 1886
   },
   "statuses": {
     "Closed": 4,
-    "Information Requested": 1422,
+    "Information Requested": 1425,
     "Open": 838
   },
   "sources": {
@@ -29,7 +29,7 @@
     "Texas Department of Public Safety": 69,
     "U.S. Department of State - Rewards for Justice": 240,
     "U.S. Marshals Service": 62,
-    "United States Postal Inspection Service": 306,
+    "United States Postal Inspection Service": 309,
     "Vancouver Police Department": 2,
     "Vernon North Okanagan RCMP": 1,
     "平顶山市公安局": 1,
@@ -43,19 +43,19 @@
     "龙岩市公安局": 43
   },
   "rewards": {
-    "published": 1497,
+    "published": 1500,
     "notPublished": 767,
     "maximum": 25000000,
     "currencies": {
       "CAD": 207,
       "CNY": 122,
-      "USD": 1168
+      "USD": 1171
     }
   },
   "images": {
     "casesWithoutPrimaryImage": 0,
     "localPrimaryImages": 191,
-    "remotePrimaryImages": 2073
+    "remotePrimaryImages": 2076
   },
   "regions": {
     "casesWithoutRegion": 45
@@ -65,9 +65,7 @@
     "staleSources": [
       "fq",
       "cfseu-bc",
-      "rfj",
-      "uspis",
-      "cn-police"
+      "rfj"
     ]
   },
   "checks": {

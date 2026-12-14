@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T09:27:19.050047+00:00",
-  "sourceFingerprint": "05ddf378e97852359d9abe6cc6835d1a664c955b12ea8b37ab5a5455af3d125f",
+  "generatedAt": "2026-12-14T09:18:15.333507+00:00",
+  "sourceFingerprint": "7921748ae911a0733a4355890bea007d9ffe701b493ce5a880b7e1181d49c4eb",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 392,
+    "city": 394,
     "region": 176
   },
   "unresolved": [
@@ -33,6 +33,7 @@
     "St. Albert, Ontario",
     "Sunshine Coast, British Columbia",
     "Taiban, New Mexico",
+    "Thompson, Missouri",
     "Wallace, California",
     "Waverly, Georgia",
     "Wikieup, Arizona",
@@ -2576,6 +2577,16 @@
         "approximate": false
       }
     ],
+    "uspis-16942": [
+      {
+        "label": "Dublin, California",
+        "latitude": 37.70215,
+        "longitude": -121.93579,
+        "precision": "city",
+        "locationType": "title_location",
+        "approximate": false
+      }
+    ],
     "usms-isaiah-daqwon-harris": [
       {
         "label": "Hampton, Virginia",
@@ -2849,6 +2860,16 @@
         "label": "Edmonds, Washington",
         "latitude": 47.81065,
         "longitude": -122.37736,
+        "precision": "city",
+        "locationType": "title_location",
+        "approximate": false
+      }
+    ],
+    "uspis-16180": [
+      {
+        "label": "Riverside, California",
+        "latitude": 33.95335,
+        "longitude": -117.39616,
         "precision": "city",
         "locationType": "title_location",
         "approximate": false
