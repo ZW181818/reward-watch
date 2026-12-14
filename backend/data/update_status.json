@@ -1,15 +1,14 @@
 {
-  "updatedAt": "2026-12-13T23:03:57.654571+00:00",
+  "updatedAt": "2026-12-14T02:25:15.303039+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2264,
   "batch": {
-    "name": "us-justice",
+    "name": "china",
     "requestedSources": [
-      "usms",
-      "txdps"
+      "cn-police"
     ],
-    "updatedToday": 10,
+    "updatedToday": 0,
     "totalSources": 14
   },
   "sources": [
@@ -138,8 +137,8 @@
       "usedStaleData": false,
       "count": 62,
       "error": null,
-      "durationSeconds": 10.217,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-13T23:03:57.654571+00:00",
       "lastSuccessAt": "2026-12-13T23:03:57.654571+00:00"
     },
@@ -177,8 +176,8 @@
       "usedStaleData": false,
       "count": 69,
       "error": null,
-      "durationSeconds": 8.577,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-13T23:03:57.654571+00:00",
       "lastSuccessAt": "2026-12-13T23:03:57.654571+00:00"
     },
@@ -186,13 +185,13 @@
       "id": "cn-police",
       "name": "Mainland China official public-security criminal reward notices",
       "country": "China",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 122,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-13T02:45:30.788652+00:00",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "durationSeconds": 35.756,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-14T02:25:15.303039+00:00",
       "lastSuccessAt": "2026-12-13T02:45:30.788652+00:00"
     }
   ]
