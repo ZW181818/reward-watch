@@ -3644,47 +3644,6 @@
     "rewardCurrency": "USD"
   },
   {
-    "id": "fbi-f1af47e4bd99425c8ef6da6b2f9bbe7e",
-    "title": "TAG GILKESON",
-    "agency": "Federal Bureau of Investigation",
-    "country": "US",
-    "regions": [
-      "Texas"
-    ],
-    "caseType": "Crimes Against Children",
-    "description": "Failure to Timely Appear (Accessory After the Fact)",
-    "reward": null,
-    "rewardText": null,
-    "status": "Open",
-    "summary": "Tag Gilkeson is wanted for allegedly helping a friend flee prosecution in the Northern District of Texas, on or around September 12, 2025, after learning that the man had knowingly received and possessed child pornography. Gilkeson allegedly provided a hotel room, instructions on how to flee the country on a cruise ship, and offered to continue the man's employment once he escaped the country. He also allegedly and knowingly withheld evidence of child pornography in the ceiling of his office for the man. Gilkeson was indicted for Accessory After the Fact on March 25, 2026, and was subsequently arrested on April 2, 2026. Gilkeson was released with pre-trial conditions and an ankle monitor. He was scheduled to appear in court on June 8, 2026, but did not show up to court. On the days leading up to June 8, 2026, Gilkeson withdrew approximately $100,000, left his family goodbye letters, and purchased various weapons. Gilkeson’s ankle monitor was cut off and found near Streetman, Texas. On June 8, 2026, a federal arrest warrant was issued for Gilkeson in the United States District Court, Northern District of Texas, Dallas Texas, after he was charged with Failure to Timely Appear.",
-    "warningMessage": "SHOULD BE CONSIDERED ARMED AND DANGEROUS",
-    "aliases": [
-      "Thomas Allen Gilkeson",
-      "Jon Smith"
-    ],
-    "dateOfBirth": "October 13, 1975",
-    "placeOfBirth": "West Virginia",
-    "sex": "Male",
-    "race": "White",
-    "nationality": "American",
-    "hair": "Brown",
-    "eyes": "Hazel",
-    "height": "5'10\"",
-    "weight": "165 pounds",
-    "fieldOffice": "Dallas",
-    "publishedDate": "2026-08-24",
-    "lastVerified": "2026-12-15",
-    "sourceUpdatedDate": "2026-09-15",
-    "sourceUrl": "https://www.fbi.gov/wanted/cac/tag-gilkeson",
-    "sourceTitle": "FBI Wanted: TAG GILKESON",
-    "sourceAuthor": "Federal Bureau of Investigation",
-    "imageUrl": "https://www.fbi.gov/wanted/cac/tag-gilkeson/@@images/image",
-    "imageUrls": [
-      "https://www.fbi.gov/wanted/cac/tag-gilkeson/@@images/image"
-    ],
-    "rewardCurrency": null
-  },
-  {
     "id": "rfj-221400",
     "title": "Obaidullah",
     "agency": "U.S. Department of State - Rewards for Justice",
@@ -42449,44 +42408,6 @@
     "imageUrls": [
       "https://www.fbi.gov/wanted/vicap/missing-persons/mitchel-valaudyne-iviquel---somerville-ma/@@images/image",
       "https://www.fbi.gov/wanted/vicap/missing-persons/mitchel-valaudyne-iviquel---somerville-ma/mitchel-valaudyne-iviquel1.png"
-    ],
-    "rewardCurrency": null
-  },
-  {
-    "id": "fbi-d548a08c041645169413d17bc117c678",
-    "title": "UNKNOWN SUSPECT - HALLANDALE BEACH, FLORIDA",
-    "agency": "Federal Bureau of Investigation",
-    "country": "US",
-    "regions": [
-      "Florida"
-    ],
-    "caseType": "ViCAP",
-    "description": "August 28, 1989 Hallandale Beach, Florida",
-    "reward": null,
-    "rewardText": null,
-    "status": "Information Requested",
-    "summary": "On August 28, 1989, at approximately 1:10 A.M., restaurant manager Mitchell Ringler was found deceased in Tony Roma’s Restaurant in Hallandale Beach, Florida. Ringler was found in his office, which was in disarray and money was missing from the office safe. The offender is believed to have entered the restaurant shortly before closing and spent some time at the bar. Also, an unidentified white pick-up truck containing two White males was seen outside of the restaurant around closing time. The offender was described as a White male, 20 to 30 years old, who stood approximately 5’8” to 5’10” tall. He had sandy-blond hair that was combed straight back. He was clean shaven, neat looking, and spoke slowly without a defined accent. He talked to several restaurant employees and used the phrase, “short of two hoofs and a horn.” He was also a cigarette smoker.",
-    "warningMessage": null,
-    "aliases": [],
-    "dateOfBirth": null,
-    "placeOfBirth": null,
-    "sex": "Male",
-    "race": "White",
-    "nationality": null,
-    "hair": "Blond",
-    "eyes": null,
-    "height": "5'8\" to 5'10\"",
-    "weight": null,
-    "fieldOffice": null,
-    "publishedDate": "2023-08-02",
-    "lastVerified": "2026-12-15",
-    "sourceUpdatedDate": "2026-03-15",
-    "sourceUrl": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unknown-suspect---hallandale-beach-florida",
-    "sourceTitle": "FBI Wanted: UNKNOWN SUSPECT - HALLANDALE BEACH, FLORIDA",
-    "sourceAuthor": "Federal Bureau of Investigation",
-    "imageUrl": "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unknown-suspect---hallandale-beach-florida/@@images/image",
-    "imageUrls": [
-      "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/unknown-suspect---hallandale-beach-florida/@@images/image"
     ],
     "rewardCurrency": null
   },
