@@ -1,5 +1,46 @@
 [
   {
+    "id": "rcmp-bc-4359757-ricky-james-gagne",
+    "title": "Ricky James Gagne",
+    "agency": "Prince George RCMP",
+    "country": "Canada",
+    "regions": [
+      "British Columbia"
+    ],
+    "caseType": "Wanted Person",
+    "description": "Content Photo of Ricky James Gagne File #: 2026-42836 This week, the Prince George RCMP is featuring 71-year-old Ricky James Gagne for Wanted Wednesday. Ricky James Gagne is wanted on one endorsed warrant for the following: Sexual assault (two counts) Sexual interference (two counts) Ricky James Gagne is described as: White male 6'1\" (185 cm) 243 lb (110 kg) Grey hair Blue eyes If you have any information about Ricky James Gagne's whereabouts, please contact Prince George RCMP at 250-561-3300. If you wish to remain anonymous, contact Crime Stoppers at 1-800-222-8477 (TIPS).",
+    "reward": null,
+    "rewardText": null,
+    "status": "Open",
+    "summary": "Photo of Ricky James Gagne File #: 2026-42836 This week, the Prince George RCMP is featuring 71-year-old Ricky James Gagne for Wanted Wednesday. Ricky James Gagne is wanted on one endorsed warrant for the following: Sexual assault (two counts) Sexual interference (two counts) Ricky James Gagne is described as: White male 6'1\" (185 cm) 243 lb (110 kg) Grey hair Blue eyes If you have any information about Ricky James Gagne's whereabouts, please contact Prince George RCMP at 250-561-3300. If you wish to remain anonymous, contact Crime Stoppers at 1-800-222-8477 (TIPS).",
+    "warningMessage": "Do not approach or attempt to apprehend this person. Submit information directly to the RCMP.",
+    "aliases": [],
+    "age": "71",
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": "Male",
+    "race": "White",
+    "nationality": null,
+    "hair": "Grey",
+    "eyes": "Blue",
+    "height": "6'1\"",
+    "weight": "243 lbs",
+    "locations": "City of Prince George, British Columbia",
+    "distinguishingFeatures": null,
+    "fieldOffice": "City of Prince George",
+    "publishedDate": "2026-12-16",
+    "lastVerified": "2026-12-16",
+    "sourceUpdatedDate": "2026-12-15",
+    "sourceUrl": "https://rcmp.ca/en/bc/prince-george/news/2026/12/4359757",
+    "sourceTitle": "Wanted: Ricky James Gagne",
+    "sourceAuthor": "Prince George RCMP",
+    "imageUrl": "https://rcmp.ca/sites/default/files/styles/large_480x480/public/images/gagne.jpeg?itok=m3oyPO8P",
+    "imageUrls": [
+      "https://rcmp.ca/sites/default/files/styles/large_480x480/public/images/gagne.jpeg?itok=m3oyPO8P"
+    ],
+    "rewardCurrency": null
+  },
+  {
     "id": "txdps-2011",
     "title": "Marphillip Deadriane White",
     "agency": "Texas Department of Public Safety",
