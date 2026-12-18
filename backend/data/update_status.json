@@ -1,14 +1,15 @@
 {
-  "updatedAt": "2026-12-18T10:28:29.410125+00:00",
+  "updatedAt": "2026-12-18T14:19:46.614918+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2272,
+  "totalCount": 2273,
   "batch": {
-    "name": "us-postal",
+    "name": "us-justice",
     "requestedSources": [
-      "uspis"
+      "usms",
+      "txdps"
     ],
-    "updatedToday": 2,
+    "updatedToday": 3,
     "totalSources": 14
   },
   "sources": [
@@ -135,12 +136,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 62,
+      "count": 63,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-17T14:34:18.771020+00:00",
-      "lastSuccessAt": "2026-12-17T14:34:18.771020+00:00"
+      "durationSeconds": 10.218,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-18T14:19:46.614918+00:00",
+      "lastSuccessAt": "2026-12-18T14:19:46.614918+00:00"
     },
     {
       "id": "ns-reward",
@@ -163,8 +164,8 @@
       "usedStaleData": true,
       "count": 309,
       "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-      "durationSeconds": 0.218,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-18T10:28:29.410125+00:00",
       "lastSuccessAt": "2026-12-17T11:02:47.649203+00:00"
     },
@@ -176,9 +177,9 @@
       "usedStaleData": true,
       "count": 69,
       "error": "URLError: <urlopen error [Errno 111] Connection refused>",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-17T14:34:18.771020+00:00",
+      "durationSeconds": 0.148,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-18T14:19:46.614918+00:00",
       "lastSuccessAt": "2026-12-17T01:36:09.463876+00:00"
     },
     {

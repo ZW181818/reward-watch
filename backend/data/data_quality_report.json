@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T10:28:29.410125+00:00",
-  "totalCases": 2272,
-  "sourceRecords": 2311,
+  "generatedAt": "2026-12-18T14:19:46.614918+00:00",
+  "totalCases": 2273,
+  "sourceRecords": 2312,
   "multiSourceCases": 38,
   "countries": {
     "Canada": 259,
     "China": 122,
-    "US": 1891
+    "US": 1892
   },
   "statuses": {
     "Closed": 4,
     "Information Requested": 1429,
-    "Open": 839
+    "Open": 840
   },
   "sources": {
     "CFSEU-BC": 3,
@@ -28,7 +28,7 @@
     "Terrace RCMP": 2,
     "Texas Department of Public Safety": 69,
     "U.S. Department of State - Rewards for Justice": 240,
-    "U.S. Marshals Service": 62,
+    "U.S. Marshals Service": 63,
     "United States Postal Inspection Service": 309,
     "Vancouver Police Department": 2,
     "Vernon North Okanagan RCMP": 1,
@@ -43,19 +43,19 @@
     "龙岩市公安局": 43
   },
   "rewards": {
-    "published": 1502,
+    "published": 1503,
     "notPublished": 770,
     "maximum": 25000000,
     "currencies": {
       "CAD": 207,
       "CNY": 122,
-      "USD": 1173
+      "USD": 1174
     }
   },
   "images": {
     "casesWithoutPrimaryImage": 0,
     "localPrimaryImages": 191,
-    "remotePrimaryImages": 2081
+    "remotePrimaryImages": 2082
   },
   "regions": {
     "casesWithoutRegion": 45
