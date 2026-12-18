@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T21:53:18.962293+00:00",
-  "sourceFingerprint": "7fb3cacf00d6c8344f23b5e76e39b37ffde9d0ec9a7e5fbc30c5006a440ba315",
+  "generatedAt": "2026-12-18T23:52:06.210822+00:00",
+  "sourceFingerprint": "8dcc6b1e404c111fee2a21839d19c4cf2eb0dd2dcdc5805c8cbf6bdf2e262688",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 398,
+    "city": 397,
     "region": 177
   },
   "unresolved": [
@@ -193,16 +193,6 @@
         "label": "Edinburg, Texas",
         "latitude": 26.30174,
         "longitude": -98.16334,
-        "precision": "city",
-        "locationType": "official_location",
-        "approximate": false
-      }
-    ],
-    "txdps-2008": [
-      {
-        "label": "Royse City, Texas",
-        "latitude": 32.97512,
-        "longitude": -96.33248,
         "precision": "city",
         "locationType": "official_location",
         "approximate": false
