@@ -1,15 +1,14 @@
 {
-  "updatedAt": "2026-12-20T13:43:48.743520+00:00",
+  "updatedAt": "2026-12-20T16:05:10.519498+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2276,
   "batch": {
-    "name": "us-justice",
+    "name": "china",
     "requestedSources": [
-      "usms",
-      "txdps"
+      "cn-police"
     ],
-    "updatedToday": 2,
+    "updatedToday": 3,
     "totalSources": 14
   },
   "sources": [
@@ -138,8 +137,8 @@
       "usedStaleData": false,
       "count": 63,
       "error": null,
-      "durationSeconds": 18.982,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-20T13:43:48.743520+00:00",
       "lastSuccessAt": "2026-12-20T13:43:48.743520+00:00"
     },
@@ -177,8 +176,8 @@
       "usedStaleData": true,
       "count": 68,
       "error": "URLError: <urlopen error [Errno 111] Connection refused>",
-      "durationSeconds": 0.289,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-20T13:43:48.743520+00:00",
       "lastSuccessAt": "2026-12-19T13:31:36.891896+00:00"
     },
@@ -190,10 +189,10 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-19T15:49:54.590911+00:00",
-      "lastSuccessAt": "2026-12-19T15:49:54.590911+00:00"
+      "durationSeconds": 145.102,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-20T16:05:10.519498+00:00",
+      "lastSuccessAt": "2026-12-20T16:05:10.519498+00:00"
     }
   ]
 }
