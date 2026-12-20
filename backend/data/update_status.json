@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-20T21:29:27.490610+00:00",
+  "updatedAt": "2026-12-20T23:48:42.612162+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2276,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
-      "rcmp-sk",
-      "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "fq",
+      "cfseu-bc",
+      "rfj",
+      "uspis",
+      "txdps"
     ],
-    "updatedToday": 9,
+    "updatedToday": 11,
     "totalSources": 14
   },
   "sources": [
@@ -49,8 +50,8 @@
       "usedStaleData": false,
       "count": 7,
       "error": null,
-      "durationSeconds": 1.002,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-20T21:29:27.490610+00:00",
       "lastSuccessAt": "2026-12-20T21:29:27.490610+00:00"
     },
@@ -62,9 +63,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-20T18:47:43.708186+00:00",
+      "durationSeconds": 0.136,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-20T23:48:42.612162+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -88,8 +89,8 @@
       "usedStaleData": false,
       "count": 12,
       "error": null,
-      "durationSeconds": 8.078,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-20T21:29:27.490610+00:00",
       "lastSuccessAt": "2026-12-20T21:29:27.490610+00:00"
     },
@@ -101,8 +102,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 2.971,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-20T21:29:27.490610+00:00",
       "lastSuccessAt": "2026-12-20T21:29:27.490610+00:00"
     },
@@ -114,23 +115,23 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.28,
+      "durationSeconds": 0.185,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-20T21:29:27.490610+00:00",
+      "lastAttemptAt": "2026-12-20T23:48:42.612162+00:00",
       "lastSuccessAt": null
     },
     {
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(106965 bytes read)",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-20T05:37:33.563722+00:00",
-      "lastSuccessAt": "2026-12-19T23:21:47.256372+00:00"
+      "error": null,
+      "durationSeconds": 5.734,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-20T23:48:42.612162+00:00",
+      "lastSuccessAt": "2026-12-20T23:48:42.612162+00:00"
     },
     {
       "id": "usms",
@@ -166,23 +167,23 @@
       "usedStaleData": true,
       "count": 309,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-20T10:04:02.115601+00:00",
+      "durationSeconds": 65.932,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-20T23:48:42.612162+00:00",
       "lastSuccessAt": "2026-12-19T10:06:50.225963+00:00"
     },
     {
       "id": "txdps",
       "name": "Texas DPS active Most Wanted reward directories",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 68,
-      "error": "URLError: <urlopen error [Errno 111] Connection refused>",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-20T13:43:48.743520+00:00",
-      "lastSuccessAt": "2026-12-19T13:31:36.891896+00:00"
+      "error": null,
+      "durationSeconds": 10.433,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-20T23:48:42.612162+00:00",
+      "lastSuccessAt": "2026-12-20T23:48:42.612162+00:00"
     },
     {
       "id": "cn-police",
