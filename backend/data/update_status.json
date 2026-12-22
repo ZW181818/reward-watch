@@ -1,13 +1,12 @@
 {
-  "updatedAt": "2026-12-22T15:16:24.642109+00:00",
+  "updatedAt": "2026-12-22T17:57:41.519558+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2276,
   "batch": {
-    "name": "us-justice",
+    "name": "china",
     "requestedSources": [
-      "usms",
-      "txdps"
+      "cn-police"
     ],
     "updatedToday": 11,
     "totalSources": 14
@@ -138,8 +137,8 @@
       "usedStaleData": false,
       "count": 63,
       "error": null,
-      "durationSeconds": 14.132,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-22T15:16:24.642109+00:00",
       "lastSuccessAt": "2026-12-22T15:16:24.642109+00:00"
     },
@@ -177,8 +176,8 @@
       "usedStaleData": false,
       "count": 68,
       "error": null,
-      "durationSeconds": 8.358,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-22T15:16:24.642109+00:00",
       "lastSuccessAt": "2026-12-22T15:16:24.642109+00:00"
     },
@@ -190,10 +189,10 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-22T02:23:42.665856+00:00",
-      "lastSuccessAt": "2026-12-22T02:23:42.665856+00:00"
+      "durationSeconds": 141.97,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-22T17:57:41.519558+00:00",
+      "lastSuccessAt": "2026-12-22T17:57:41.519558+00:00"
     }
   ]
 }
