@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T22:58:21.307347+00:00",
-  "totalCases": 2276,
-  "sourceRecords": 2315,
+  "generatedAt": "2026-12-23T00:46:17.918969+00:00",
+  "totalCases": 2277,
+  "sourceRecords": 2316,
   "multiSourceCases": 38,
   "countries": {
     "Canada": 263,
     "China": 122,
-    "US": 1891
+    "US": 1892
   },
   "statuses": {
     "Closed": 4,
     "Information Requested": 1429,
-    "Open": 843
+    "Open": 844
   },
   "sources": {
     "CFSEU-BC": 3,
@@ -26,7 +26,7 @@
     "Saskatchewan RCMP": 6,
     "Sunshine Coast RCMP": 1,
     "Terrace RCMP": 2,
-    "Texas Department of Public Safety": 68,
+    "Texas Department of Public Safety": 69,
     "U.S. Department of State - Rewards for Justice": 240,
     "U.S. Marshals Service": 63,
     "United States Postal Inspection Service": 309,
@@ -44,18 +44,18 @@
     "龙岩市公安局": 43
   },
   "rewards": {
-    "published": 1502,
+    "published": 1503,
     "notPublished": 774,
     "maximum": 25000000,
     "currencies": {
       "CAD": 207,
       "CNY": 122,
-      "USD": 1173
+      "USD": 1174
     }
   },
   "images": {
     "casesWithoutPrimaryImage": 0,
-    "localPrimaryImages": 190,
+    "localPrimaryImages": 191,
     "remotePrimaryImages": 2086
   },
   "regions": {
@@ -66,6 +66,7 @@
     "staleSources": [
       "fq",
       "cfseu-bc",
+      "ns-reward",
       "uspis"
     ]
   },

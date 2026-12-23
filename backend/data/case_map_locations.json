@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T00:26:20.595114+00:00",
-  "sourceFingerprint": "22bf3002c022a9cacf871fddfb56c881405b007402f173bb29a4e1625babea82",
+  "generatedAt": "2026-12-23T00:46:20.690552+00:00",
+  "sourceFingerprint": "bc6d2cdf043eafe006236a841614fe58813b6457cf953fd3e86e9a4342b51b16",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 396,
+    "city": 397,
     "region": 177
   },
   "unresolved": [
@@ -46,6 +46,16 @@
     "Wollaston Lake, Saskatchewan"
   ],
   "cases": {
+    "txdps-2012": [
+      {
+        "label": "Dallas, Texas",
+        "latitude": 32.78306,
+        "longitude": -96.80667,
+        "precision": "city",
+        "locationType": "official_location",
+        "approximate": false
+      }
+    ],
     "rcmp-sk-mcivor-eninew": [
       {
         "label": "La Ronge, Saskatchewan",
