@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23T20:09:29.124247+00:00",
+  "updatedAt": "2026-12-23T22:50:59.351119+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2277,
+  "totalCount": 2276,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
     "updatedToday": 12,
     "totalSources": 14
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 1.172,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
       "lastSuccessAt": "2026-12-23T20:09:29.124247+00:00"
     },
@@ -47,12 +47,12 @@
       "country": "Canada",
       "success": true,
       "usedStaleData": false,
-      "count": 6,
+      "count": 5,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T00:46:17.918969+00:00",
-      "lastSuccessAt": "2026-12-23T00:46:17.918969+00:00"
+      "durationSeconds": 1.187,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
+      "lastSuccessAt": "2026-12-23T22:50:59.351119+00:00"
     },
     {
       "id": "fq",
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.143,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 4.302,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
       "lastSuccessAt": "2026-12-23T20:09:29.124247+00:00"
     },
@@ -84,26 +84,26 @@
       "id": "rcmp-bc",
       "name": "British Columbia RCMP wanted news releases",
       "country": "Canada",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 13,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T00:46:17.918969+00:00",
+      "error": "ValueError: source returned no publishable records",
+      "durationSeconds": 0.828,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
       "lastSuccessAt": "2026-12-23T00:46:17.918969+00:00"
     },
     {
       "id": "vpd",
       "name": "Vancouver Police wanted news releases",
       "country": "Canada",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 2,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T00:46:17.918969+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "durationSeconds": 0.124,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
       "lastSuccessAt": "2026-12-23T00:46:17.918969+00:00"
     },
     {
@@ -113,10 +113,10 @@
       "success": false,
       "usedStaleData": true,
       "count": 3,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T00:46:17.918969+00:00",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "durationSeconds": 0.183,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 6.539,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
       "lastSuccessAt": "2026-12-23T20:09:29.124247+00:00"
     },
