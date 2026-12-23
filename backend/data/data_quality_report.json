@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:46:17.918969+00:00",
+  "generatedAt": "2026-12-23T06:30:47.172220+00:00",
   "totalCases": 2277,
   "sourceRecords": 2316,
   "multiSourceCases": 38,
@@ -66,6 +66,7 @@
     "staleSources": [
       "fq",
       "cfseu-bc",
+      "rfj",
       "ns-reward",
       "uspis"
     ]
