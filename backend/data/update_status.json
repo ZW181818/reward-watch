@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-23T22:50:59.351119+00:00",
+  "updatedAt": "2026-12-24T00:46:56.396699+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2276,
+  "totalCount": 2277,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
+      "fbi",
+      "opp",
       "rcmp-sk",
+      "fq",
+      "eps",
       "rcmp-bc",
       "vpd",
-      "cfseu-bc"
+      "cfseu-bc",
+      "rfj",
+      "usms",
+      "ns-reward",
+      "uspis",
+      "txdps",
+      "cn-police"
     ],
-    "updatedToday": 12,
+    "updatedToday": 11,
     "totalSources": 14
   },
   "sources": [
@@ -23,10 +33,10 @@
       "usedStaleData": false,
       "count": 1250,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T06:30:47.172220+00:00",
-      "lastSuccessAt": "2026-12-23T06:30:47.172220+00:00"
+      "durationSeconds": 3.132,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "opp",
@@ -36,10 +46,10 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
-      "lastSuccessAt": "2026-12-23T20:09:29.124247+00:00"
+      "durationSeconds": 1.21,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "rcmp-sk",
@@ -49,10 +59,10 @@
       "usedStaleData": false,
       "count": 5,
       "error": null,
-      "durationSeconds": 1.187,
+      "durationSeconds": 0.659,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
-      "lastSuccessAt": "2026-12-23T22:50:59.351119+00:00"
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "fq",
@@ -62,9 +72,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
+      "durationSeconds": 0.122,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -75,36 +85,36 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
-      "lastSuccessAt": "2026-12-23T20:09:29.124247+00:00"
+      "durationSeconds": 2.998,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "rcmp-bc",
       "name": "British Columbia RCMP wanted news releases",
       "country": "Canada",
-      "success": false,
-      "usedStaleData": true,
-      "count": 13,
-      "error": "ValueError: source returned no publishable records",
-      "durationSeconds": 0.828,
+      "success": true,
+      "usedStaleData": false,
+      "count": 14,
+      "error": null,
+      "durationSeconds": 10.175,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
-      "lastSuccessAt": "2026-12-23T00:46:17.918969+00:00"
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "vpd",
       "name": "Vancouver Police wanted news releases",
       "country": "Canada",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 2,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.124,
+      "error": null,
+      "durationSeconds": 3.217,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
-      "lastSuccessAt": "2026-12-23T00:46:17.918969+00:00"
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "cfseu-bc",
@@ -113,24 +123,24 @@
       "success": false,
       "usedStaleData": true,
       "count": 3,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "durationSeconds": 0.183,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "durationSeconds": 0.229,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-23T22:50:59.351119+00:00",
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
       "lastSuccessAt": null
     },
     {
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(588262 bytes read)",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T06:30:47.172220+00:00",
-      "lastSuccessAt": "2026-12-23T00:46:17.918969+00:00"
+      "error": null,
+      "durationSeconds": 6.466,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "usms",
@@ -140,10 +150,10 @@
       "usedStaleData": false,
       "count": 63,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T15:08:21.929520+00:00",
-      "lastSuccessAt": "2026-12-23T15:08:21.929520+00:00"
+      "durationSeconds": 11.045,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "ns-reward",
@@ -153,22 +163,22 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T20:09:29.124247+00:00",
-      "lastSuccessAt": "2026-12-23T20:09:29.124247+00:00"
+      "durationSeconds": 6.92,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "uspis",
       "name": "U.S. Postal Inspection Service wanted posters with cash rewards",
       "country": "US",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 309,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T11:29:18.204033+00:00",
+      "error": "TimeoutError: The read operation timed out",
+      "durationSeconds": 76.951,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
       "lastSuccessAt": "2026-12-23T11:29:18.204033+00:00"
     },
     {
@@ -179,10 +189,10 @@
       "usedStaleData": false,
       "count": 69,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T15:08:21.929520+00:00",
-      "lastSuccessAt": "2026-12-23T15:08:21.929520+00:00"
+      "durationSeconds": 7.651,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     },
     {
       "id": "cn-police",
@@ -192,10 +202,10 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-23T17:52:57.785080+00:00",
-      "lastSuccessAt": "2026-12-23T17:52:57.785080+00:00"
+      "durationSeconds": 200.882,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
     }
   ]
 }
