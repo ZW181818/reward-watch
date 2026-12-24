@@ -1,12 +1,15 @@
 {
-  "updatedAt": "2026-12-24T17:39:47.711726+00:00",
+  "updatedAt": "2026-12-24T20:13:07.762676+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "china",
+    "name": "canada-east",
     "requestedSources": [
-      "cn-police"
+      "opp",
+      "fq",
+      "eps",
+      "ns-reward"
     ],
     "updatedToday": 11,
     "totalSources": 14
@@ -33,10 +36,10 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
-      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
+      "durationSeconds": 1.017,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T20:13:07.762676+00:00",
+      "lastSuccessAt": "2026-12-24T20:13:07.762676+00:00"
     },
     {
       "id": "rcmp-sk",
@@ -59,9 +62,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "durationSeconds": 0.11,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T20:13:07.762676+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -72,10 +75,10 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
-      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
+      "durationSeconds": 4.805,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T20:13:07.762676+00:00",
+      "lastSuccessAt": "2026-12-24T20:13:07.762676+00:00"
     },
     {
       "id": "rcmp-bc",
@@ -150,10 +153,10 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
-      "lastSuccessAt": "2026-12-24T00:46:56.396699+00:00"
+      "durationSeconds": 4.227,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T20:13:07.762676+00:00",
+      "lastSuccessAt": "2026-12-24T20:13:07.762676+00:00"
     },
     {
       "id": "uspis",
@@ -189,8 +192,8 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": 112.511,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-24T17:39:47.711726+00:00",
       "lastSuccessAt": "2026-12-24T17:39:47.711726+00:00"
     }
