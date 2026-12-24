@@ -1,13 +1,12 @@
 {
-  "updatedAt": "2026-12-24T06:41:09.418108+00:00",
+  "updatedAt": "2026-12-24T11:24:10.319955+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "us-core",
+    "name": "us-postal",
     "requestedSources": [
-      "fbi",
-      "rfj"
+      "uspis"
     ],
     "updatedToday": 11,
     "totalSources": 14
@@ -21,8 +20,8 @@
       "usedStaleData": false,
       "count": 1250,
       "error": null,
-      "durationSeconds": 1.877,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-24T06:41:09.418108+00:00",
       "lastSuccessAt": "2026-12-24T06:41:09.418108+00:00"
     },
@@ -125,8 +124,8 @@
       "usedStaleData": false,
       "count": 240,
       "error": null,
-      "durationSeconds": 0.498,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-24T06:41:09.418108+00:00",
       "lastSuccessAt": "2026-12-24T06:41:09.418108+00:00"
     },
@@ -164,9 +163,9 @@
       "usedStaleData": true,
       "count": 309,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-24T00:46:56.396699+00:00",
+      "durationSeconds": 65.098,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-24T11:24:10.319955+00:00",
       "lastSuccessAt": "2026-12-23T11:29:18.204033+00:00"
     },
     {
