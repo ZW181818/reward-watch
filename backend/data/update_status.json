@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-25T11:28:42.182411+00:00",
+  "updatedAt": "2026-12-25T15:06:41.481893+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "us-postal",
+    "name": "us-justice",
     "requestedSources": [
-      "uspis"
+      "usms",
+      "txdps"
     ],
     "updatedToday": 11,
     "totalSources": 14
@@ -137,10 +138,10 @@
       "usedStaleData": false,
       "count": 63,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-25T00:41:32.560351+00:00",
-      "lastSuccessAt": "2026-12-25T00:41:32.560351+00:00"
+      "durationSeconds": 5.698,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-25T15:06:41.481893+00:00",
+      "lastSuccessAt": "2026-12-25T15:06:41.481893+00:00"
     },
     {
       "id": "ns-reward",
@@ -163,8 +164,8 @@
       "usedStaleData": true,
       "count": 309,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": 59.187,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-25T11:28:42.182411+00:00",
       "lastSuccessAt": "2026-12-23T11:29:18.204033+00:00"
     },
@@ -172,13 +173,13 @@
       "id": "txdps",
       "name": "Texas DPS active Most Wanted reward directories",
       "country": "US",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 69,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-25T00:41:32.560351+00:00",
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "durationSeconds": 0.116,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-25T15:06:41.481893+00:00",
       "lastSuccessAt": "2026-12-25T00:41:32.560351+00:00"
     },
     {
