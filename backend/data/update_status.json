@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-25T20:04:36.118470+00:00",
+  "updatedAt": "2026-12-25T22:47:22.348446+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
     "updatedToday": 11,
     "totalSources": 14
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 0.891,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-25T20:04:36.118470+00:00",
       "lastSuccessAt": "2026-12-25T20:04:36.118470+00:00"
     },
@@ -49,10 +49,10 @@
       "usedStaleData": false,
       "count": 5,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-25T00:41:32.560351+00:00",
-      "lastSuccessAt": "2026-12-25T00:41:32.560351+00:00"
+      "durationSeconds": 0.961,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-25T22:47:22.348446+00:00",
+      "lastSuccessAt": "2026-12-25T22:47:22.348446+00:00"
     },
     {
       "id": "fq",
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.088,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-25T20:04:36.118470+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 5.276,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-25T20:04:36.118470+00:00",
       "lastSuccessAt": "2026-12-25T20:04:36.118470+00:00"
     },
@@ -88,10 +88,10 @@
       "usedStaleData": false,
       "count": 14,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-25T00:41:32.560351+00:00",
-      "lastSuccessAt": "2026-12-25T00:41:32.560351+00:00"
+      "durationSeconds": 17.28,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-25T22:47:22.348446+00:00",
+      "lastSuccessAt": "2026-12-25T22:47:22.348446+00:00"
     },
     {
       "id": "vpd",
@@ -101,10 +101,10 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-25T00:41:32.560351+00:00",
-      "lastSuccessAt": "2026-12-25T00:41:32.560351+00:00"
+      "durationSeconds": 2.768,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-25T22:47:22.348446+00:00",
+      "lastSuccessAt": "2026-12-25T22:47:22.348446+00:00"
     },
     {
       "id": "cfseu-bc",
@@ -114,9 +114,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-25T00:41:32.560351+00:00",
+      "durationSeconds": 0.216,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-25T22:47:22.348446+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 4.478,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-25T20:04:36.118470+00:00",
       "lastSuccessAt": "2026-12-25T20:04:36.118470+00:00"
     },
