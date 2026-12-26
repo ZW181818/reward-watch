@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T21:42:30.383884+00:00",
+  "updatedAt": "2026-12-26T23:57:11.097260+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
-      "rcmp-sk",
-      "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "fq",
+      "cfseu-bc",
+      "rfj",
+      "uspis"
     ],
-    "updatedToday": 10,
+    "updatedToday": 11,
     "totalSources": 14
   },
   "sources": [
@@ -49,8 +49,8 @@
       "usedStaleData": false,
       "count": 5,
       "error": null,
-      "durationSeconds": 1.156,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-26T21:42:30.383884+00:00",
       "lastSuccessAt": "2026-12-26T21:42:30.383884+00:00"
     },
@@ -62,9 +62,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-26T19:04:37.804298+00:00",
+      "durationSeconds": 0.072,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-26T23:57:11.097260+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -88,8 +88,8 @@
       "usedStaleData": false,
       "count": 14,
       "error": null,
-      "durationSeconds": 8.983,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-26T21:42:30.383884+00:00",
       "lastSuccessAt": "2026-12-26T21:42:30.383884+00:00"
     },
@@ -101,8 +101,8 @@
       "usedStaleData": true,
       "count": 2,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.16,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-26T21:42:30.383884+00:00",
       "lastSuccessAt": "2026-12-26T00:32:16.794923+00:00"
     },
@@ -113,24 +113,24 @@
       "success": false,
       "usedStaleData": true,
       "count": 3,
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "durationSeconds": 0.185,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "durationSeconds": 0.133,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-26T21:42:30.383884+00:00",
+      "lastAttemptAt": "2026-12-26T23:57:11.097260+00:00",
       "lastSuccessAt": null
     },
     {
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(105884 bytes read)",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-26T06:37:13.136721+00:00",
-      "lastSuccessAt": "2026-12-25T00:41:32.560351+00:00"
+      "error": null,
+      "durationSeconds": 2.103,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-26T23:57:11.097260+00:00",
+      "lastSuccessAt": "2026-12-26T23:57:11.097260+00:00"
     },
     {
       "id": "usms",
@@ -166,9 +166,9 @@
       "usedStaleData": true,
       "count": 309,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-26T10:56:12.591546+00:00",
+      "durationSeconds": 55.955,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-26T23:57:11.097260+00:00",
       "lastSuccessAt": "2026-12-23T11:29:18.204033+00:00"
     },
     {
