@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T19:06:39.251003+00:00",
+  "updatedAt": "2026-12-27T22:08:07.099002+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
-    "updatedToday": 8,
+    "updatedToday": 11,
     "totalSources": 14
   },
   "sources": [
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 1.357,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-27T19:06:39.251003+00:00",
       "lastSuccessAt": "2026-12-27T19:06:39.251003+00:00"
     },
@@ -49,10 +49,10 @@
       "usedStaleData": false,
       "count": 5,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-26T21:42:30.383884+00:00",
-      "lastSuccessAt": "2026-12-26T21:42:30.383884+00:00"
+      "durationSeconds": 0.465,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-27T22:08:07.099002+00:00",
+      "lastSuccessAt": "2026-12-27T22:08:07.099002+00:00"
     },
     {
       "id": "fq",
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.075,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-27T19:06:39.251003+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 1.622,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-27T19:06:39.251003+00:00",
       "lastSuccessAt": "2026-12-27T19:06:39.251003+00:00"
     },
@@ -88,23 +88,23 @@
       "usedStaleData": false,
       "count": 14,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-26T21:42:30.383884+00:00",
-      "lastSuccessAt": "2026-12-26T21:42:30.383884+00:00"
+      "durationSeconds": 13.416,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-27T22:08:07.099002+00:00",
+      "lastSuccessAt": "2026-12-27T22:08:07.099002+00:00"
     },
     {
       "id": "vpd",
       "name": "Vancouver Police wanted news releases",
       "country": "Canada",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 2,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-26T21:42:30.383884+00:00",
-      "lastSuccessAt": "2026-12-26T00:32:16.794923+00:00"
+      "error": null,
+      "durationSeconds": 2.434,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-27T22:08:07.099002+00:00",
+      "lastSuccessAt": "2026-12-27T22:08:07.099002+00:00"
     },
     {
       "id": "cfseu-bc",
@@ -114,9 +114,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-26T23:57:11.097260+00:00",
+      "durationSeconds": 0.21,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-27T22:08:07.099002+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 9.269,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-27T19:06:39.251003+00:00",
       "lastSuccessAt": "2026-12-27T19:06:39.251003+00:00"
     },
