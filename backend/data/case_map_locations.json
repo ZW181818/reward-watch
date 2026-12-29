@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T03:14:10.656358+00:00",
-  "sourceFingerprint": "5a06fbbe010e6f3ef5fc4915b870da821588e649bccf555e147666c34eabc6ce",
+  "generatedAt": "2026-12-29T21:30:36.886177+00:00",
+  "sourceFingerprint": "5b2e03bdfd86979a50d7daec3beb93ba5bb906a0efc5519223d2ddce701f20d6",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 396,
+    "city": 397,
     "region": 177
   },
   "unresolved": [
@@ -46,6 +46,16 @@
     "Wollaston Lake, Saskatchewan"
   ],
   "cases": {
+    "eps-cardinaldavid": [
+      {
+        "label": "Edmonton, Alberta",
+        "latitude": 53.55014,
+        "longitude": -113.46871,
+        "precision": "city",
+        "locationType": "official_location",
+        "approximate": false
+      }
+    ],
     "rcmp-bc-4360012-derek-george-boucher": [
       {
         "label": "Prince George, British Columbia",

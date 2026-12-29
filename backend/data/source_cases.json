@@ -56431,6 +56431,47 @@
     "rewardCurrency": null
   },
   {
+    "id": "eps-cardinaldavid",
+    "title": "David CARDINAL",
+    "agency": "Edmonton Police Service",
+    "country": "Canada",
+    "regions": [
+      "Alberta"
+    ],
+    "caseType": "Wanted Person",
+    "description": "CARDINAL is currently at Large, Wanted for Manslaughter/ use of firearm, possess prohibited firearm, failing to comply with conditions of a release order, and failing to attend Court. CARDINAL, while bound by a release Order with the condition to report to a Community Corrections Officer, failed to report and failed to attend Court, which resulted in warrants being issued for his arrest. Marks, Scars and Tattoos Front Torso- Tattoo- ROSARY Right neck- Tattoo- JON Upper left back- Tattoo- Fairy Upper left arm- Tattoo- CROSS BANNER “HILDA JOSEPHINE POWDER” Left hand- tattoo- CLOWNS Left Forearm- Tattoo- LIPS \"JLYN\" INITIAL \"C\" COI FISH Left Chest- tattoo- PRAYING HANDS WITH ROSARY Right Forearm- tattoo- TANA/ D Left Elbow- Surgical Scar Right Forearm- Scar Upper left arm- Surgical Scar",
+    "reward": null,
+    "rewardText": null,
+    "status": "Open",
+    "summary": "CARDINAL is currently at Large, Wanted for Manslaughter/ use of firearm, possess prohibited firearm, failing to comply with conditions of a release order, and failing to attend Court. CARDINAL, while bound by a release Order with the condition to report to a Community Corrections Officer, failed to report and failed to attend Court, which resulted in warrants being issued for his arrest. Marks, Scars and Tattoos Front Torso- Tattoo- ROSARY Right neck- Tattoo- JON Upper left back- Tattoo- Fairy Upper left arm- Tattoo- CROSS BANNER “HILDA JOSEPHINE POWDER” Left hand- tattoo- CLOWNS Left Forearm- Tattoo- LIPS \"JLYN\" INITIAL \"C\" COI FISH Left Chest- tattoo- PRAYING HANDS WITH ROSARY Right Forearm- tattoo- TANA/ D Left Elbow- Surgical Scar Right Forearm- Scar Upper left arm- Surgical Scar Physical description published by the agency: Thin build with brown eyes and brown or blond dyed hair.",
+    "warningMessage": "Do not approach or attempt to apprehend this person. Submit information directly to the Edmonton Police Service.",
+    "aliases": [],
+    "age": "43",
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "sex": null,
+    "race": null,
+    "nationality": null,
+    "hair": "Blond Dyed",
+    "eyes": "With Brown",
+    "height": "6'4\"",
+    "weight": "165 lbs",
+    "locations": "Edmonton, Alberta",
+    "distinguishingFeatures": "Thin build with brown eyes and brown or blond dyed hair.",
+    "fieldOffice": "Edmonton",
+    "publishedDate": "2026-12-29",
+    "lastVerified": "2026-12-29",
+    "sourceUpdatedDate": "2026-12-29",
+    "sourceUrl": "https://www.edmontonpolice.ca/CrimeFiles/EdmontonsMostWanted/CARDINALDavid",
+    "sourceTitle": "Edmonton's Most Wanted: David CARDINAL",
+    "sourceAuthor": "Edmonton Police Service",
+    "imageUrl": "https://www.edmontonpolice.ca/-/media/EPS External/Images/Crime Files/MostWanted/2026/CARDINAL David.png",
+    "imageUrls": [
+      "https://www.edmontonpolice.ca/-/media/EPS External/Images/Crime Files/MostWanted/2026/CARDINAL David.png"
+    ],
+    "rewardCurrency": null
+  },
+  {
     "id": "eps-chrismeer",
     "title": "Christopher MEER",
     "agency": "Edmonton Police Service",
