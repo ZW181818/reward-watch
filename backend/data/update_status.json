@@ -1,25 +1,15 @@
 {
-  "updatedAt": "2026-12-29T03:14:07.272711+00:00",
+  "updatedAt": "2026-12-29T07:39:00.364755+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2276,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "opp",
-      "rcmp-sk",
-      "fq",
-      "eps",
-      "cfseu-bc",
-      "rfj",
-      "usms",
-      "ns-reward",
-      "uspis",
-      "txdps",
-      "cn-police"
+      "rfj"
     ],
-    "updatedToday": 9,
+    "updatedToday": 10,
     "totalSources": 14
   },
   "sources": [
@@ -31,10 +21,10 @@
       "usedStaleData": false,
       "count": 1250,
       "error": null,
-      "durationSeconds": 2.259,
+      "durationSeconds": 1.183,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
-      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
+      "lastAttemptAt": "2026-12-29T07:39:00.364755+00:00",
+      "lastSuccessAt": "2026-12-29T07:39:00.364755+00:00"
     },
     {
       "id": "opp",
@@ -44,8 +34,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 1.586,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
@@ -57,8 +47,8 @@
       "usedStaleData": true,
       "count": 5,
       "error": "ValueError: No current Saskatchewan RCMP wanted-persons release was found",
-      "durationSeconds": 0.673,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-28T00:15:08.870459+00:00"
     },
@@ -70,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.104,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -83,8 +73,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 2.283,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
@@ -122,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.223,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": null
     },
@@ -131,14 +121,14 @@
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(124637 bytes read)",
-      "durationSeconds": 6.378,
+      "error": null,
+      "durationSeconds": 2.224,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
-      "lastSuccessAt": "2026-12-28T07:21:15.604000+00:00"
+      "lastAttemptAt": "2026-12-29T07:39:00.364755+00:00",
+      "lastSuccessAt": "2026-12-29T07:39:00.364755+00:00"
     },
     {
       "id": "usms",
@@ -148,8 +138,8 @@
       "usedStaleData": false,
       "count": 63,
       "error": null,
-      "durationSeconds": 13.64,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
@@ -161,8 +151,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 8.027,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
@@ -174,8 +164,8 @@
       "usedStaleData": true,
       "count": 309,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": 77.524,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-23T11:29:18.204033+00:00"
     },
@@ -187,8 +177,8 @@
       "usedStaleData": false,
       "count": 68,
       "error": null,
-      "durationSeconds": 8.976,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
@@ -200,8 +190,8 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": 108.178,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     }
