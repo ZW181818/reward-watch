@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T23:56:33.675766+00:00",
+  "updatedAt": "2026-12-29T01:47:14.190932+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
-    "updatedToday": 11,
+    "updatedToday": 2,
     "totalSources": 14
   },
   "sources": [
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 0.97,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
       "lastSuccessAt": "2026-12-28T23:56:33.675766+00:00"
     },
@@ -45,13 +45,13 @@
       "id": "rcmp-sk",
       "name": "Saskatchewan RCMP monthly wanted persons",
       "country": "Canada",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 5,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T00:15:08.870459+00:00",
+      "error": "ValueError: No current Saskatchewan RCMP wanted-persons release was found",
+      "durationSeconds": 0.339,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
       "lastSuccessAt": "2026-12-28T00:15:08.870459+00:00"
     },
     {
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.082,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": 4.904,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
       "lastSuccessAt": "2026-12-28T23:56:33.675766+00:00"
     },
@@ -88,10 +88,10 @@
       "usedStaleData": false,
       "count": 14,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T00:15:08.870459+00:00",
-      "lastSuccessAt": "2026-12-28T00:15:08.870459+00:00"
+      "durationSeconds": 16.282,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
+      "lastSuccessAt": "2026-12-29T01:47:14.190932+00:00"
     },
     {
       "id": "vpd",
@@ -101,10 +101,10 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T00:15:08.870459+00:00",
-      "lastSuccessAt": "2026-12-28T00:15:08.870459+00:00"
+      "durationSeconds": 3.283,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
+      "lastSuccessAt": "2026-12-29T01:47:14.190932+00:00"
     },
     {
       "id": "cfseu-bc",
@@ -114,9 +114,9 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T00:15:08.870459+00:00",
+      "durationSeconds": 0.182,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 4.67,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
       "lastSuccessAt": "2026-12-28T23:56:33.675766+00:00"
     },
