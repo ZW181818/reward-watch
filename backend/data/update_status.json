@@ -1,17 +1,25 @@
 {
-  "updatedAt": "2026-12-29T01:47:14.190932+00:00",
+  "updatedAt": "2026-12-29T03:14:07.272711+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
-  "totalCount": 2277,
+  "totalCount": 2276,
   "batch": {
-    "name": "canada-west",
+    "name": "catch-up",
     "requestedSources": [
+      "fbi",
+      "opp",
       "rcmp-sk",
-      "rcmp-bc",
-      "vpd",
-      "cfseu-bc"
+      "fq",
+      "eps",
+      "cfseu-bc",
+      "rfj",
+      "usms",
+      "ns-reward",
+      "uspis",
+      "txdps",
+      "cn-police"
     ],
-    "updatedToday": 2,
+    "updatedToday": 9,
     "totalSources": 14
   },
   "sources": [
@@ -23,10 +31,10 @@
       "usedStaleData": false,
       "count": 1250,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T07:21:15.604000+00:00",
-      "lastSuccessAt": "2026-12-28T07:21:15.604000+00:00"
+      "durationSeconds": 2.259,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
+      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
     {
       "id": "opp",
@@ -36,10 +44,10 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
-      "lastSuccessAt": "2026-12-28T23:56:33.675766+00:00"
+      "durationSeconds": 1.586,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
+      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
     {
       "id": "rcmp-sk",
@@ -49,9 +57,9 @@
       "usedStaleData": true,
       "count": 5,
       "error": "ValueError: No current Saskatchewan RCMP wanted-persons release was found",
-      "durationSeconds": 0.339,
+      "durationSeconds": 0.673,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-28T00:15:08.870459+00:00"
     },
     {
@@ -62,9 +70,9 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
+      "durationSeconds": 0.104,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
     {
@@ -75,10 +83,10 @@
       "usedStaleData": false,
       "count": 9,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
-      "lastSuccessAt": "2026-12-28T23:56:33.675766+00:00"
+      "durationSeconds": 2.283,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
+      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
     {
       "id": "rcmp-bc",
@@ -88,8 +96,8 @@
       "usedStaleData": false,
       "count": 14,
       "error": null,
-      "durationSeconds": 16.282,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
       "lastSuccessAt": "2026-12-29T01:47:14.190932+00:00"
     },
@@ -101,8 +109,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 3.283,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
       "lastSuccessAt": "2026-12-29T01:47:14.190932+00:00"
     },
@@ -114,22 +122,22 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.182,
+      "durationSeconds": 0.223,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-29T01:47:14.190932+00:00",
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": null
     },
     {
       "id": "rfj",
       "name": "U.S. Department of State Rewards for Justice",
       "country": "US",
-      "success": true,
-      "usedStaleData": false,
+      "success": false,
+      "usedStaleData": true,
       "count": 240,
-      "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T07:21:15.604000+00:00",
+      "error": "IncompleteRead: IncompleteRead(124637 bytes read)",
+      "durationSeconds": 6.378,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-28T07:21:15.604000+00:00"
     },
     {
@@ -140,10 +148,10 @@
       "usedStaleData": false,
       "count": 63,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T18:06:31.324644+00:00",
-      "lastSuccessAt": "2026-12-28T18:06:31.324644+00:00"
+      "durationSeconds": 13.64,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
+      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
     {
       "id": "ns-reward",
@@ -153,10 +161,10 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T23:56:33.675766+00:00",
-      "lastSuccessAt": "2026-12-28T23:56:33.675766+00:00"
+      "durationSeconds": 8.027,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
+      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
     {
       "id": "uspis",
@@ -166,9 +174,9 @@
       "usedStaleData": true,
       "count": 309,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T12:58:36.186312+00:00",
+      "durationSeconds": 77.524,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
       "lastSuccessAt": "2026-12-23T11:29:18.204033+00:00"
     },
     {
@@ -177,12 +185,12 @@
       "country": "US",
       "success": true,
       "usedStaleData": false,
-      "count": 69,
+      "count": 68,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T18:06:31.324644+00:00",
-      "lastSuccessAt": "2026-12-28T18:06:31.324644+00:00"
+      "durationSeconds": 8.976,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
+      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     },
     {
       "id": "cn-police",
@@ -192,10 +200,10 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2026-12-28T21:28:23.836213+00:00",
-      "lastSuccessAt": "2026-12-28T21:28:23.836213+00:00"
+      "durationSeconds": 108.178,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2026-12-29T03:14:07.272711+00:00",
+      "lastSuccessAt": "2026-12-29T03:14:07.272711+00:00"
     }
   ]
 }

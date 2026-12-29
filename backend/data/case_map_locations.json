@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T00:47:00.316527+00:00",
-  "sourceFingerprint": "a4f4cc667c09e0eb4e88591074f106f6b574f9f1ddaac6846f2eef30abbbaca9",
+  "generatedAt": "2026-12-29T03:14:10.656358+00:00",
+  "sourceFingerprint": "5a06fbbe010e6f3ef5fc4915b870da821588e649bccf555e147666c34eabc6ce",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
-    "city": 397,
+    "city": 396,
     "region": 177
   },
   "unresolved": [
@@ -156,16 +156,6 @@
         "precision": "region",
         "locationType": "broad_region",
         "approximate": true
-      }
-    ],
-    "txdps-2011": [
-      {
-        "label": "Katy, Texas",
-        "latitude": 29.78579,
-        "longitude": -95.8244,
-        "precision": "city",
-        "locationType": "official_location",
-        "approximate": false
       }
     ],
     "usms-johnny-maurice-avery": [
