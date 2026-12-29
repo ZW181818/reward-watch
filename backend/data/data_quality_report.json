@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:30:34.398619+00:00",
+  "generatedAt": "2026-12-29T23:29:09.026180+00:00",
   "totalCases": 2277,
   "sourceRecords": 2316,
   "multiSourceCases": 38,
@@ -64,7 +64,6 @@
   "freshness": {
     "allSourcesFresh": false,
     "staleSources": [
-      "rcmp-sk",
       "fq",
       "cfseu-bc",
       "uspis"
