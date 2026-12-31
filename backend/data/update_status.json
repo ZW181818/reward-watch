@@ -1,25 +1,13 @@
 {
-  "updatedAt": "2026-12-31T01:20:27.023118+00:00",
+  "updatedAt": "2026-12-31T07:17:50.062695+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "catch-up",
+    "name": "us-core",
     "requestedSources": [
       "fbi",
-      "opp",
-      "rcmp-sk",
-      "fq",
-      "eps",
-      "rcmp-bc",
-      "vpd",
-      "cfseu-bc",
-      "rfj",
-      "usms",
-      "ns-reward",
-      "uspis",
-      "txdps",
-      "cn-police"
+      "rfj"
     ],
     "updatedToday": 10,
     "totalSources": 14
@@ -33,10 +21,10 @@
       "usedStaleData": false,
       "count": 1251,
       "error": null,
-      "durationSeconds": 1.759,
+      "durationSeconds": 1.566,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
-      "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
+      "lastAttemptAt": "2026-12-31T07:17:50.062695+00:00",
+      "lastSuccessAt": "2026-12-31T07:17:50.062695+00:00"
     },
     {
       "id": "opp",
@@ -46,8 +34,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 0.897,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -59,8 +47,8 @@
       "usedStaleData": false,
       "count": 5,
       "error": null,
-      "durationSeconds": 0.678,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -72,8 +60,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.08,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -85,8 +73,8 @@
       "usedStaleData": false,
       "count": 10,
       "error": null,
-      "durationSeconds": 7.005,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -98,8 +86,8 @@
       "usedStaleData": false,
       "count": 14,
       "error": null,
-      "durationSeconds": 3.274,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -111,8 +99,8 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": 2.872,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -124,8 +112,8 @@
       "usedStaleData": true,
       "count": 3,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.178,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": null
     },
@@ -136,10 +124,10 @@
       "success": false,
       "usedStaleData": true,
       "count": 240,
-      "error": "IncompleteRead: IncompleteRead(104452 bytes read)",
-      "durationSeconds": 1.873,
+      "error": "IncompleteRead: IncompleteRead(104436 bytes read)",
+      "durationSeconds": 2.302,
       "attemptedThisRun": true,
-      "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
+      "lastAttemptAt": "2026-12-31T07:17:50.062695+00:00",
       "lastSuccessAt": "2026-12-30T01:32:07.988154+00:00"
     },
     {
@@ -150,8 +138,8 @@
       "usedStaleData": false,
       "count": 63,
       "error": null,
-      "durationSeconds": 5.43,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -163,8 +151,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 5.546,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -176,8 +164,8 @@
       "usedStaleData": true,
       "count": 309,
       "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": 80.962,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-23T11:29:18.204033+00:00"
     },
@@ -189,8 +177,8 @@
       "usedStaleData": false,
       "count": 67,
       "error": null,
-      "durationSeconds": 7.851,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     },
@@ -202,8 +190,8 @@
       "usedStaleData": false,
       "count": 122,
       "error": null,
-      "durationSeconds": 144.222,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2026-12-31T01:20:27.023118+00:00",
       "lastSuccessAt": "2026-12-31T01:20:27.023118+00:00"
     }
