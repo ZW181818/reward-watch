@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T07:37:01.078222+00:00",
-  "sourceFingerprint": "395c73fa5b6c5a61b1c10ee9d57c087041eabdb625105e3c31446d03522d78f8",
+  "generatedAt": "2027-01-01T12:45:43.611076+00:00",
+  "sourceFingerprint": "d3d89f0224060c9efc527be9f84b40d7529860c6edcb10032c4e965fdb224407",
   "attribution": "GeoNames (CC BY 4.0) and official notice location labels",
   "precisionCounts": {
     "city": 396,
@@ -46,6 +46,16 @@
     "Wollaston Lake, Saskatchewan"
   ],
   "cases": {
+    "uspis-20318": [
+      {
+        "label": "San Bruno, California",
+        "latitude": 37.63049,
+        "longitude": -122.41108,
+        "precision": "city",
+        "locationType": "title_location",
+        "approximate": false
+      }
+    ],
     "eps-cardinaldavid": [
       {
         "label": "Edmonton, Alberta",
@@ -475,16 +485,6 @@
         "longitude": -128.60345,
         "precision": "city",
         "locationType": "official_location",
-        "approximate": false
-      }
-    ],
-    "uspis-20318": [
-      {
-        "label": "San Bruno, California",
-        "latitude": 37.63049,
-        "longitude": -122.41108,
-        "precision": "city",
-        "locationType": "title_location",
         "approximate": false
       }
     ],
