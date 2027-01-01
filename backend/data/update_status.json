@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T21:27:43.263400+00:00",
+  "updatedAt": "2027-01-01T23:29:59.476149+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 1197,
   "batch": {
-    "name": "canada-east",
+    "name": "canada-west",
     "requestedSources": [
-      "opp",
-      "fq",
-      "eps",
-      "ns-reward"
+      "rcmp-sk",
+      "rcmp-bc",
+      "vpd",
+      "cfseu-bc"
     ],
-    "updatedToday": 11,
+    "updatedToday": 12,
     "totalSources": 14
   },
   "sources": [
@@ -36,8 +36,8 @@
       "usedStaleData": false,
       "count": 96,
       "error": null,
-      "durationSeconds": 1.519,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2027-01-01T21:27:43.263400+00:00",
       "lastSuccessAt": "2027-01-01T21:27:43.263400+00:00"
     },
@@ -45,14 +45,14 @@
       "id": "rcmp-sk",
       "name": "Saskatchewan RCMP monthly wanted persons",
       "country": "Canada",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 5,
-      "error": "ValueError: No current Saskatchewan RCMP wanted-persons release was found",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2027-01-01T01:38:44.550220+00:00",
-      "lastSuccessAt": "2026-12-31T23:28:15.753113+00:00"
+      "error": null,
+      "durationSeconds": 0.559,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2027-01-01T23:29:59.476149+00:00",
+      "lastSuccessAt": "2027-01-01T23:29:59.476149+00:00"
     },
     {
       "id": "fq",
@@ -62,8 +62,8 @@
       "usedStaleData": true,
       "count": 16,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "durationSeconds": 0.103,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2027-01-01T21:27:43.263400+00:00",
       "lastSuccessAt": "2026-10-08T00:27:54.742012+00:00"
     },
@@ -75,8 +75,8 @@
       "usedStaleData": false,
       "count": 10,
       "error": null,
-      "durationSeconds": 1.793,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2027-01-01T21:27:43.263400+00:00",
       "lastSuccessAt": "2027-01-01T21:27:43.263400+00:00"
     },
@@ -88,10 +88,10 @@
       "usedStaleData": false,
       "count": 14,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2027-01-01T01:38:44.550220+00:00",
-      "lastSuccessAt": "2027-01-01T01:38:44.550220+00:00"
+      "durationSeconds": 11.237,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2027-01-01T23:29:59.476149+00:00",
+      "lastSuccessAt": "2027-01-01T23:29:59.476149+00:00"
     },
     {
       "id": "vpd",
@@ -101,10 +101,10 @@
       "usedStaleData": false,
       "count": 2,
       "error": null,
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2027-01-01T01:38:44.550220+00:00",
-      "lastSuccessAt": "2027-01-01T01:38:44.550220+00:00"
+      "durationSeconds": 3.259,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2027-01-01T23:29:59.476149+00:00",
+      "lastSuccessAt": "2027-01-01T23:29:59.476149+00:00"
     },
     {
       "id": "cfseu-bc",
@@ -113,10 +113,10 @@
       "success": false,
       "usedStaleData": true,
       "count": 3,
-      "error": "URLError: <urlopen error timed out>",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2027-01-01T01:38:44.550220+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "durationSeconds": 0.195,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2027-01-01T23:29:59.476149+00:00",
       "lastSuccessAt": null
     },
     {
@@ -153,8 +153,8 @@
       "usedStaleData": false,
       "count": 118,
       "error": null,
-      "durationSeconds": 9.197,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2027-01-01T21:27:43.263400+00:00",
       "lastSuccessAt": "2027-01-01T21:27:43.263400+00:00"
     },
