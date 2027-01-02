@@ -1,15 +1,14 @@
 {
-  "updatedAt": "2027-01-02T07:04:13.185047+00:00",
+  "updatedAt": "2027-01-02T11:27:42.521414+00:00",
   "allSourcesFresh": false,
   "allSourcesUpdatedToday": false,
   "totalCount": 2277,
   "batch": {
-    "name": "us-core",
+    "name": "us-postal",
     "requestedSources": [
-      "fbi",
-      "rfj"
+      "uspis"
     ],
-    "updatedToday": 11,
+    "updatedToday": 12,
     "totalSources": 14
   },
   "sources": [
@@ -21,8 +20,8 @@
       "usedStaleData": false,
       "count": 1251,
       "error": null,
-      "durationSeconds": 2.044,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2027-01-02T07:04:13.185047+00:00",
       "lastSuccessAt": "2027-01-02T07:04:13.185047+00:00"
     },
@@ -125,8 +124,8 @@
       "usedStaleData": true,
       "count": 240,
       "error": "IncompleteRead: IncompleteRead(185700 bytes read)",
-      "durationSeconds": 4.141,
-      "attemptedThisRun": true,
+      "durationSeconds": null,
+      "attemptedThisRun": false,
       "lastAttemptAt": "2027-01-02T07:04:13.185047+00:00",
       "lastSuccessAt": "2027-01-02T01:34:30.255099+00:00"
     },
@@ -160,14 +159,14 @@
       "id": "uspis",
       "name": "U.S. Postal Inspection Service wanted posters with cash rewards",
       "country": "US",
-      "success": false,
-      "usedStaleData": true,
+      "success": true,
+      "usedStaleData": false,
       "count": 309,
-      "error": "TimeoutError: The read operation timed out",
-      "durationSeconds": null,
-      "attemptedThisRun": false,
-      "lastAttemptAt": "2027-01-02T01:34:30.255099+00:00",
-      "lastSuccessAt": "2027-01-01T12:45:40.945703+00:00"
+      "error": null,
+      "durationSeconds": 393.883,
+      "attemptedThisRun": true,
+      "lastAttemptAt": "2027-01-02T11:27:42.521414+00:00",
+      "lastSuccessAt": "2027-01-02T11:27:42.521414+00:00"
     },
     {
       "id": "txdps",
